@@ -108,6 +108,8 @@ Currently designing and operating production GCP platforms in an enterprise envi
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Wi-Fi 8 &lpar;802.11bn&rpar; Explained: Why Reliability Beats Raw Speed**](https://www.alekseialeinikov.com/en/blog/topics/lab/wifi-8-802-11bn-vs-wifi-7-routers) &nbsp;·&nbsp; <sub>Nov 27, 2026</sub>
+- [**Grafana k6 vs. Apache JMeter: Load Testing, Open Models &amp; CI Gates**](https://www.alekseialeinikov.com/en/blog/topics/devops/grafana-k6-vs-apache-jmeter-load-testing) &nbsp;·&nbsp; <sub>Nov 27, 2026</sub>
 - [**CQRS Pattern Explained: CQRS vs. Event Sourcing &amp; 3 Levels of Complexity**](https://www.alekseialeinikov.com/en/blog/topics/architecture/cqrs-pattern-and-event-sourcing) &nbsp;·&nbsp; <sub>Nov 26, 2026</sub>
 - [**384 GB Local AI Cluster via USB4? AMD Ryzen AI Max+ PRO 495 &amp; Windows RDMA Explained**](https://www.alekseialeinikov.com/en/blog/topics/lab/amd-ryzen-ai-max-pro-495-rdma-usb4-local-ai-cluster) &nbsp;·&nbsp; <sub>Nov 26, 2026</sub>
 - [**MongoDB in Docker for Production: Replica Sets, WiredTiger, Auth &amp; Backups**](https://www.alekseialeinikov.com/en/blog/topics/data/mongodb-in-docker-production) &nbsp;·&nbsp; <sub>Nov 26, 2026</sub>
@@ -115,9 +117,7 @@ Currently designing and operating production GCP platforms in an enterprise envi
 - [**Hono vs Express vs Fastify: Node.js 26 Benchmark &amp; Trade-offs**](https://www.alekseialeinikov.com/en/blog/topics/programming/hono-vs-express-vs-fastify-benchmark) &nbsp;·&nbsp; <sub>Nov 25, 2026</sub>
 - [**GLM-5.4 Explained: Z.ai&#39;s Loop Transformer, Vision Coding Plan, and the Missing Benchmarks**](https://www.alekseialeinikov.com/en/blog/topics/ai/glm-5-4-explained-loop-transformer-coding-plan) &nbsp;·&nbsp; <sub>Nov 24, 2026</sub>
 - [**PostgreSQL VACUUM &amp; Bloat: Dead Tuples, HOT Updates &amp; Compaction**](https://www.alekseialeinikov.com/en/blog/topics/data/postgresql-vacuum-and-bloat-production-guide) &nbsp;·&nbsp; <sub>Nov 24, 2026</sub>
-- [**TanStack Start 1.0 vs Next.js: Explicit Type Safety vs Framework Magic**](https://www.alekseialeinikov.com/en/blog/topics/programming/tanstack-start-1-vs-nextjs-architecture-comparison) &nbsp;·&nbsp; <sub>Nov 24, 2026</sub>
-- [**Inkling 2 Mini &amp; Looped Transformers: Architecture, Benchmarks &amp; Local Setup**](https://www.alekseialeinikov.com/en/blog/topics/ai/inkling-2-mini-looped-transformers-local-ai-guide) &nbsp;·&nbsp; <sub>Nov 23, 2026</sub>
-- [**JetKVM vs PiKVM vs NanoKVM: Hardware IP-KVM Comparison, Latency &amp; Security**](https://www.alekseialeinikov.com/en/blog/topics/lab/jetkvm-vs-pikvm-vs-nanokvm-ip-kvm-guide) &nbsp;·&nbsp; <sub>Nov 21, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**TanStack Start 1.0 vs Next.js: Explicit Type Safety vs Framework Magic**](https://www.alekseialeinikov.com/en/blog/topics/programming/tanstack-start-1-vs-nextjs-architecture-comparison) &nbsp;·&nbsp; <sub>Nov 24, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
