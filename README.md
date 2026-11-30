@@ -42,32 +42,30 @@ Currently designing and operating production GCP platforms in an enterprise envi
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏗️ Platform &amp; Cloud Engineering</h3>
-      Cloud-native platforms on GKE &amp; GCP — secure-by-default foundations, multi-region deployment patterns, GitOps promotion workflows, and standardized IaC across environments.
+      <h3>Platform Engineering on Google Cloud</h3>
+      Multi-region GKE platforms in production: secure-by-default foundations, GitOps promotion with Argo CD and reusable Terraform modules shared across environments.
+      <br/><br/>
+      <sub><b>PROOF</b> · Cloud Foundation Fabric <a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/pull/4372">#4372</a>, <a href="https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/pull/4025">#4025</a> · Terraform provider for Google Cloud <a href="https://github.com/GoogleCloudPlatform/magic-modules/pull/20089">#20089</a> (in review) · <a href="https://www.alekseialeinikov.com/en/blog/topics/architecture/secure-by-default-gke-reference-architecture-2026">Secure-by-default GKE reference architecture</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 Security-First Delivery</h3>
-      Zero Trust with Workload Identity Federation, Binary Authorization for supply-chain integrity, Cloud Armor WAF tuning at scale, secrets management, and policy enforcement via OPA/Kyverno.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Reliability &amp; Observability</h3>
-      Practical SLI/SLO design, structured alerting with clear ownership, incident runbooks, and dashboards that surface signal rather than noise.
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ Automation &amp; Enablement</h3>
-      Reusable IaC modules, CI/CD templates, and deployment patterns that reduce drift, lower change risk, and help teams ship without reinventing the wheel.
+      <h3>Cloud Security</h3>
+      Zero Trust access, supply-chain integrity and policy as code, built into the platform from day one rather than added afterwards.
+      <br/><br/>
+      <sub><b>PROOF</b> · gosec <a href="https://github.com/securego/gosec/pull/1846">#1846</a>, <a href="https://github.com/securego/gosec/pull/1823">#1823</a> · Prowler <a href="https://github.com/prowler-cloud/prowler/pull/13296">#13296</a> · <a href="https://github.com/LF3551/human-risk-graph">human-risk-graph</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐍 Software Engineering</h3>
-      Internal tooling, security automations, and developer-facing services in Python, Go &amp; TypeScript — including merged contributions to official Google Cloud open-source repositories.
+      <h3>Reliability &amp; Observability</h3>
+      SLOs and alerting with clear ownership, incident runbooks and services that degrade gracefully under load.
+      <br/><br/>
+      <sub><b>PROOF</b> · go-grpc-middleware <a href="https://github.com/grpc-ecosystem/go-grpc-middleware/pull/833">#833</a> (server-driven retry delays) · Prometheus client_golang <a href="https://github.com/prometheus/client_golang/pull/2249">#2249</a> (in review)</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>☁️ Google Cloud Depth</h3>
-      Multi-region GKE, IAM architecture, VPC/network security, FinOps at org level, and AI infrastructure on Vertex AI — with 1,000+ hands-on labs and Diamond League on Cloud Skills Boost.
+      <h3>Software Engineering</h3>
+      Libraries, services and developer tools in Go, Python and TypeScript, shipped with tests, signed releases and documentation.
+      <br/><br/>
+      <sub><b>PROOF</b> · koanf <a href="https://github.com/knadh/koanf/pull/476">#476</a> (GCP Secret Manager provider) · Argo CD <a href="https://github.com/argoproj/argo-cd/pull/31017">#31017</a> · <a href="https://github.com/LF3551/ClawSec">ClawSec</a> · <a href="https://github.com/LF3551/phew">Phew</a></sub>
     </td>
   </tr>
 </table>
