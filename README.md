@@ -33,7 +33,12 @@ Currently designing and operating production GCP platforms in an enterprise envi
 ![CCSK](https://img.shields.io/badge/CSA-CCSK_v5-7D3C98?style=flat-square&logoColor=white)
 ![CCZT](https://img.shields.io/badge/CSA-CCZT-7D3C98?style=flat-square&logoColor=white)
 ![TAISE](https://img.shields.io/badge/CSA-TAISE-7D3C98?style=flat-square&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Partner_Accredited-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+
+**Publications**
+
+- [*Prompting Python Data Visualization: Design, Build, and Automate Visual Insights with Python and AI*](https://www.amazon.com/Prompting-Python-Data-Visualization-Automate/dp/9349887991/) — OrangeAVA, 2026 · ISBN 978-9349887992
+- [*Code Your Own Path*](https://www.amazon.com/gp/product/B0DNSLL5BL/) — a practical guide to growing as a developer, 2024
+- [Engineering blog](https://www.alekseialeinikov.com/en/blog) on GKE, cloud security and platform engineering — [ISSN 3057-7128](https://portal.issn.org/resource/ISSN/3057-7128)
 
 ---
 
