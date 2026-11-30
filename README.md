@@ -86,8 +86,8 @@ Currently designing and operating production GCP platforms in an enterprise envi
 | **Platform & IaC** | Kubernetes, Terraform, Argo CD (GitOps), Helm, GitHub Actions, GitLab CI |
 | **Security** | Zero Trust, Workload Identity Federation, OPA, Kyverno, Sigstore, SLSA, gosec |
 | **Observability** | Prometheus, Grafana, OpenTelemetry, Cloud Monitoring |
-| **Languages** | Go, Python, TypeScript, Bash |
-| **Also worked with** | AWS, Azure, PostgreSQL, Redis |
+| **Languages** | Go, Python, TypeScript, JavaScript, Bash |
+| **Also worked with** | AWS, Azure, PostgreSQL, MongoDB, Redis, Astro |
 
 ---
 
