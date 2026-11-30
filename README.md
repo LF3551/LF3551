@@ -127,17 +127,14 @@ Currently designing and operating production GCP platforms in an enterprise envi
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Activity
 
 <div align="center">
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=lf3551&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lf3551&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lf3551&theme=github-dark-blue&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D" />
+  <img src="https://streak-stats.demolab.com?user=lf3551&theme=default&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak for LF3551" />
+</picture>
 
 </div>
 
@@ -146,7 +143,5 @@ Currently designing and operating production GCP platforms in an enterprise envi
 <div align="center">
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support_My_Work-FBBC04?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/aleksei_aleinikov)
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=4285F4,34A853,FBBC04,EA4335&height=100&section=footer&animation=fadeIn)
 
 </div>
