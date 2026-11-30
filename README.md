@@ -76,32 +76,18 @@ Currently designing and operating production GCP platforms in an enterprise envi
 
 ## 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td align="right" width="200"><b>☁️&nbsp;&nbsp;Cloud&nbsp;&&nbsp;Infra</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=gcp,aws,azure,terraform,kubernetes,docker" height="40" /></a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>⚙️&nbsp;&nbsp;DevOps&nbsp;&&nbsp;CI/CD</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=githubactions,gitlab,ansible,bash,grafana,prometheus" height="40" /></a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>🔐&nbsp;&nbsp;Security&nbsp;&&nbsp;Net</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=kali,linux,ubuntu,debian,nginx,cloudflare,bash" height="40" /></a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>💻&nbsp;&nbsp;Languages</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,go,ts,nodejs,rust,swift" height="40" /></a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>🗄️&nbsp;&nbsp;Data&nbsp;&&nbsp;AI</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgresql,mongodb,redis,mysql,cassandra,tensorflow,pytorch" height="40" /></a></td>
-  </tr>
-  <tr>
-    <td align="right"><b>🌐&nbsp;&nbsp;Web</b></td>
-    <td><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,astro,html,css" height="40" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=gcp,kubernetes,terraform,docker,githubactions,prometheus,grafana,go,python,ts&perline=10" alt="Google Cloud, Kubernetes, Terraform, Docker, GitHub Actions, Prometheus, Grafana, Go, Python, TypeScript" />
+</p>
+
+| Area | Tools |
+|---|---|
+| **Google Cloud** | GKE, IAM, VPC, Cloud Armor, Binary Authorization, Cloud Run, Security Command Center, Vertex AI |
+| **Platform & IaC** | Kubernetes, Terraform, Argo CD (GitOps), Helm, GitHub Actions, GitLab CI |
+| **Security** | Zero Trust, Workload Identity Federation, OPA, Kyverno, Sigstore, SLSA, gosec |
+| **Observability** | Prometheus, Grafana, OpenTelemetry, Cloud Monitoring |
+| **Languages** | Go, Python, TypeScript, Bash |
+| **Also worked with** | AWS, Azure, PostgreSQL, Redis |
 
 ---
 
