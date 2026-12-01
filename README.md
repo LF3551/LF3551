@@ -37,7 +37,7 @@ Currently designing and operating production GCP platforms in an enterprise envi
 **Publications**
 
 - [*Prompting Python Data Visualization: Design, Build, and Automate Visual Insights with Python and AI*](https://www.amazon.com/Prompting-Python-Data-Visualization-Automate/dp/9349887991/) — OrangeAVA, 2026 · ISBN 978-9349887992
-- [*Code Your Own Path*](https://www.amazon.com/gp/product/B0DNSLL5BL/) — a practical guide to growing as a developer, 2024
+- [*Code Your Own Path*](https://www.amazon.com/gp/product/B0DNSLL5BL/) — Lulu, 2024 · ISBN 978-1326827649
 - [Engineering blog](https://www.alekseialeinikov.com/en/blog) on GKE, cloud security and platform engineering — [ISSN 3057-7128](https://portal.issn.org/resource/ISSN/3057-7128)
 
 ---
