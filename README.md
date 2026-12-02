@@ -89,16 +89,16 @@ Currently designing and operating production GCP platforms in an enterprise envi
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**What Is Vibe Coding? Ship in 1 Hour, Leak Data by Friday &lpar;Unless You Do This&rpar;**](https://www.alekseialeinikov.com/en/blog/topics/programming/what-is-vibe-coding-vs-ai-engineering) &nbsp;·&nbsp; <sub>Dec 1, 2026</sub>
+- [**Terraform vs Pulumi: HCL Simplicity or Real Programming Languages?**](https://www.alekseialeinikov.com/en/blog/topics/devops/terraform-vs-pulumi) &nbsp;·&nbsp; <sub>Dec 1, 2026</sub>
+- [**Data Cleaning in Python and SQL: The Production Pipeline &lpar;and a 3M-Row Benchmark&rpar;**](https://www.alekseialeinikov.com/en/blog/topics/data/data-cleaning-python-sql-guide) &nbsp;·&nbsp; <sub>Nov 30, 2026</sub>
+- [**Post-Quantum Encryption in Practice: ML-KEM, TLS 1.3, and Why Origins Lag Behind Browsers**](https://www.alekseialeinikov.com/en/blog/topics/security/post-quantum-encryption-ml-kem-tls-guide) &nbsp;·&nbsp; <sub>Nov 30, 2026</sub>
 - [**6G Network &amp; Hardware Explained: Release Date, 6G vs. 5G, and AI-RAN**](https://www.alekseialeinikov.com/en/blog/topics/lab/6g-network-hardware-release-date-vs-5g) &nbsp;·&nbsp; <sub>Nov 29, 2026</sub>
 - [**Google DeepCrossAttention Explained: Supercharging Transformer Residual Connections**](https://www.alekseialeinikov.com/en/blog/topics/ai/google-deepcrossattention-transformer-residual-connections) &nbsp;·&nbsp; <sub>Nov 29, 2026</sub>
 - [**Wi-Fi 8 &lpar;802.11bn&rpar; Explained: Why Reliability Beats Raw Speed**](https://www.alekseialeinikov.com/en/blog/topics/lab/wifi-8-802-11bn-vs-wifi-7-routers) &nbsp;·&nbsp; <sub>Nov 27, 2026</sub>
 - [**Grafana k6 vs. Apache JMeter: Load Testing, Open Models &amp; CI Gates**](https://www.alekseialeinikov.com/en/blog/topics/devops/grafana-k6-vs-apache-jmeter-load-testing) &nbsp;·&nbsp; <sub>Nov 27, 2026</sub>
 - [**CQRS Pattern Explained: CQRS vs. Event Sourcing &amp; 3 Levels of Complexity**](https://www.alekseialeinikov.com/en/blog/topics/architecture/cqrs-pattern-and-event-sourcing) &nbsp;·&nbsp; <sub>Nov 26, 2026</sub>
-- [**384 GB Local AI Cluster via USB4? AMD Ryzen AI Max+ PRO 495 &amp; Windows RDMA Explained**](https://www.alekseialeinikov.com/en/blog/topics/lab/amd-ryzen-ai-max-pro-495-rdma-usb4-local-ai-cluster) &nbsp;·&nbsp; <sub>Nov 26, 2026</sub>
-- [**MongoDB in Docker for Production: Replica Sets, WiredTiger, Auth &amp; Backups**](https://www.alekseialeinikov.com/en/blog/topics/data/mongodb-in-docker-production) &nbsp;·&nbsp; <sub>Nov 26, 2026</sub>
-- [**Go 1.27 Web APIs: Chi + net/http vs Gin vs Fiber v3**](https://www.alekseialeinikov.com/en/blog/topics/programming/go-1-27-chi-net-http-vs-gin-vs-fiber-benchmark) &nbsp;·&nbsp; <sub>Nov 25, 2026</sub>
-- [**Hono vs Express vs Fastify: Node.js 26 Benchmark &amp; Trade-offs**](https://www.alekseialeinikov.com/en/blog/topics/programming/hono-vs-express-vs-fastify-benchmark) &nbsp;·&nbsp; <sub>Nov 25, 2026</sub>
-- [**GLM-5.4 Explained: Z.ai&#39;s Loop Transformer, Vision Coding Plan, and the Missing Benchmarks**](https://www.alekseialeinikov.com/en/blog/topics/ai/glm-5-4-explained-loop-transformer-coding-plan) &nbsp;·&nbsp; <sub>Nov 24, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**384 GB Local AI Cluster via USB4? AMD Ryzen AI Max+ PRO 495 &amp; Windows RDMA Explained**](https://www.alekseialeinikov.com/en/blog/topics/lab/amd-ryzen-ai-max-pro-495-rdma-usb4-local-ai-cluster) &nbsp;·&nbsp; <sub>Nov 26, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
