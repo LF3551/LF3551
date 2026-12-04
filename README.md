@@ -89,6 +89,8 @@ Currently designing and operating production GCP platforms in an enterprise envi
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**External Secrets Operator in Kubernetes: ClusterSecretStore, Rotation &amp; GitOps Guide**](https://www.alekseialeinikov.com/en/blog/topics/devops/external-secrets-operator-kubernetes-secrets-manager-guide) &nbsp;·&nbsp; <sub>Dec 4, 2026</sub>
+- [**10GbE Home Network: SFP+ &lpar;Fiber &amp; DAC&rpar; vs. 10GBASE-T &lpar;RJ45&rpar; — Power, Heat &amp; PCIe Lanes**](https://www.alekseialeinikov.com/en/blog/topics/lab/10gbe-home-network-sfp-plus-vs-10gbase-t) &nbsp;·&nbsp; <sub>Dec 4, 2026</sub>
 - [**Self-Hosted vs Managed Cloud Browser: Simplify Playwright Infrastructure**](https://www.alekseialeinikov.com/en/blog/topics/devops/self-hosted-playwright-vs-managed-cloud-browser-surfsky) &nbsp;·&nbsp; <sub>Dec 3, 2026</sub>
 - [**MCP Server Security Best Practices: 53% of 8,774 Remote Servers Have Zero Auth**](https://www.alekseialeinikov.com/en/blog/topics/security/mcp-server-security-best-practices-oauth-2026) &nbsp;·&nbsp; <sub>Dec 2, 2026</sub>
 - [**ty 1.0 vs. Pyrefly vs. Zuban vs. Pyright vs. mypy: The Python Type Checker Benchmark**](https://www.alekseialeinikov.com/en/blog/topics/programming/ty-vs-pyrefly-vs-zuban-vs-pyright-vs-mypy) &nbsp;·&nbsp; <sub>Dec 2, 2026</sub>
@@ -96,9 +98,7 @@ Currently designing and operating production GCP platforms in an enterprise envi
 - [**What Is Vibe Coding? Ship in 1 Hour, Leak Data by Friday &lpar;Unless You Do This&rpar;**](https://www.alekseialeinikov.com/en/blog/topics/programming/what-is-vibe-coding-vs-ai-engineering) &nbsp;·&nbsp; <sub>Dec 1, 2026</sub>
 - [**Terraform vs Pulumi: HCL Simplicity or Real Programming Languages?**](https://www.alekseialeinikov.com/en/blog/topics/devops/terraform-vs-pulumi) &nbsp;·&nbsp; <sub>Dec 1, 2026</sub>
 - [**Data Cleaning in Python and SQL: The Production Pipeline &lpar;and a 3M-Row Benchmark&rpar;**](https://www.alekseialeinikov.com/en/blog/topics/data/data-cleaning-python-sql-guide) &nbsp;·&nbsp; <sub>Nov 30, 2026</sub>
-- [**Post-Quantum Encryption in Practice: ML-KEM, TLS 1.3, and Why Origins Lag Behind Browsers**](https://www.alekseialeinikov.com/en/blog/topics/security/post-quantum-encryption-ml-kem-tls-guide) &nbsp;·&nbsp; <sub>Nov 30, 2026</sub>
-- [**6G Network &amp; Hardware Explained: Release Date, 6G vs. 5G, and AI-RAN**](https://www.alekseialeinikov.com/en/blog/topics/lab/6g-network-hardware-release-date-vs-5g) &nbsp;·&nbsp; <sub>Nov 29, 2026</sub>
-- [**Google DeepCrossAttention Explained: Supercharging Transformer Residual Connections**](https://www.alekseialeinikov.com/en/blog/topics/ai/google-deepcrossattention-transformer-residual-connections) &nbsp;·&nbsp; <sub>Nov 29, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Post-Quantum Encryption in Practice: ML-KEM, TLS 1.3, and Why Origins Lag Behind Browsers**](https://www.alekseialeinikov.com/en/blog/topics/security/post-quantum-encryption-ml-kem-tls-guide) &nbsp;·&nbsp; <sub>Nov 30, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
