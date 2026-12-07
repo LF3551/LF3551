@@ -11,6 +11,7 @@
 [![Medium](https://img.shields.io/badge/Medium-@aleksei.aleinikov.gr-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aleksei.aleinikov.gr)
 [![Bluesky](https://img.shields.io/badge/Bluesky-alekseialeinikov.com-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/alekseialeinikov.com)
 [![Cloud Skills Boost](https://img.shields.io/badge/Cloud_Skills_Boost-Diamond_League_180k+-FBBC04?style=for-the-badge&logo=googlecloud&logoColor=black)](https://www.cloudskillsboost.google/public_profiles/3f0276b2-6903-48d5-adf1-8831d5555c7e)
+[![Follow on GitHub](https://img.shields.io/github/followers/LF3551?label=Follow&style=for-the-badge&logo=github&color=24292f)](https://github.com/LF3551)
 
 <img src="https://komarev.com/ghpvc/?username=lf3551&style=flat&color=4285F4&label=Profile+Views" alt="profile views" />
 
@@ -39,6 +40,20 @@ Currently designing and operating production GCP platforms in an enterprise envi
 - [*Prompting Python Data Visualization: Design, Build, and Automate Visual Insights with Python and AI*](https://www.amazon.com/Prompting-Python-Data-Visualization-Automate/dp/9349887991/) — OrangeAVA, 2026 · ISBN 978-9349887992
 - [*Code Your Own Path*](https://www.amazon.com/gp/product/B0DNSLL5BL/) — Lulu, 2024 · ISBN 978-1326827649
 - [Engineering blog](https://www.alekseialeinikov.com/en/blog) on GKE, cloud security and platform engineering — [ISSN 3057-7128](https://portal.issn.org/resource/ISSN/3057-7128)
+
+---
+
+## 🚀 Open Source
+
+| Project | What it does | |
+|---|---|---|
+| [**human-risk-graph**](https://github.com/LF3551/human-risk-graph) | Finds the people your security depends on: bus factor, approval concentration and control-bypass risk, with a fix plan and ISO 27001 / SOC 2 / DORA mapping. | [![Stars](https://img.shields.io/github/stars/LF3551/human-risk-graph?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/human-risk-graph/stargazers) |
+| [**awesome-webmcp-sites**](https://github.com/LF3551/awesome-webmcp-sites) | Live websites that give AI agents tools with WebMCP, verified in a browser every week, with an [open dataset and search](https://lf3551.github.io/awesome-webmcp-sites/) of their 1,400+ tools. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-webmcp-sites?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-webmcp-sites/stargazers) |
+| [**awesome-gcp**](https://github.com/LF3551/awesome-gcp) | Curated Google Cloud tools and resources: GKE, Cloud Run, BigQuery, Vertex AI, Terraform, security and FinOps. Links checked weekly. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-gcp?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-gcp/stargazers) |
+| [**awesome-wireguard**](https://github.com/LF3551/awesome-wireguard) | Curated, link-checked WireGuard and Tailscale tools: mesh VPNs, self-hosted servers, web UIs, clients and guides. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-wireguard?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-wireguard/stargazers) |
+| [**Worta**](https://chromewebstore.google.com/detail/worta/glmkbclallhhgjcdojhdhjgkadghbimc) | Chrome extension that teaches you the words you read: translation in context and reviews right on the page. Free, private, 39 languages. | [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/worta/glmkbclallhhgjcdojhdhjgkadghbimc) |
+
+New tools and lists show up here first: **[follow @LF3551](https://github.com/LF3551)** to see them, and star the ones that help you.
 
 ---
 
