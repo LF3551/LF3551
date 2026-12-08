@@ -2,18 +2,12 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=4285F4,34A853,FBBC04,EA4335&height=200&section=header&text=Aleksei%20Aleinikov&fontSize=48&fontColor=fff&fontAlignY=35&desc=Google%20Cloud%20Ambassador%20%E2%80%94%20Infrastructure&descSize=18&descAlignY=58&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=4285F4&center=true&width=750&lines=Senior+Platform+Security+Engineer;Google+Cloud+Ambassador+%E2%80%94+Infrastructure;5%C3%97+GCP+Professional+Certified;Zero+Trust+%7C+Kubernetes+%7C+Terraform+%7C+IAM;Building+Secure%2C+Scalable+Cloud+Platforms)](https://git.io/typing-svg)
-
-<br/>
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-alekseialeinikov.com-0e4a17?style=for-the-badge&logo=firefox&logoColor=white)](https://www.alekseialeinikov.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-a--aleinikov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a-aleinikov/)
 [![Medium](https://img.shields.io/badge/Medium-@aleksei.aleinikov.gr-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aleksei.aleinikov.gr)
 [![Bluesky](https://img.shields.io/badge/Bluesky-alekseialeinikov.com-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/alekseialeinikov.com)
 [![Cloud Skills Boost](https://img.shields.io/badge/Cloud_Skills_Boost-Diamond_League_180k+-FBBC04?style=for-the-badge&logo=googlecloud&logoColor=black)](https://www.cloudskillsboost.google/public_profiles/3f0276b2-6903-48d5-adf1-8831d5555c7e)
 [![Follow on GitHub](https://img.shields.io/github/followers/LF3551?label=Follow&style=for-the-badge&logo=github&color=24292f)](https://github.com/LF3551)
-
-<img src="https://komarev.com/ghpvc/?username=lf3551&style=flat&color=4285F4&label=Profile+Views" alt="profile views" />
 
 </div>
 
@@ -47,13 +41,32 @@ Currently designing and operating production GCP platforms in an enterprise envi
 
 | Project | What it does | |
 |---|---|---|
-| [**human-risk-graph**](https://github.com/LF3551/human-risk-graph) | Finds the people your security depends on: bus factor, approval concentration and control-bypass risk, with a fix plan and ISO 27001 / SOC 2 / DORA mapping. | [![Stars](https://img.shields.io/github/stars/LF3551/human-risk-graph?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/human-risk-graph/stargazers) |
-| [**awesome-webmcp-sites**](https://github.com/LF3551/awesome-webmcp-sites) | Live websites that give AI agents tools with WebMCP, verified in a browser every week, with an [open dataset and search](https://lf3551.github.io/awesome-webmcp-sites/) of their 1,400+ tools. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-webmcp-sites?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-webmcp-sites/stargazers) |
-| [**awesome-gcp**](https://github.com/LF3551/awesome-gcp) | Curated Google Cloud tools and resources: GKE, Cloud Run, BigQuery, Vertex AI, Terraform, security and FinOps. Links checked weekly. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-gcp?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-gcp/stargazers) |
-| [**awesome-wireguard**](https://github.com/LF3551/awesome-wireguard) | Curated, link-checked WireGuard and Tailscale tools: mesh VPNs, self-hosted servers, web UIs, clients and guides. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-wireguard?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-wireguard/stargazers) |
+| [**human-risk-graph**](https://github.com/LF3551/human-risk-graph) | Finds the people your security depends on: bus factor, approval concentration and control-bypass risk, with a fix plan and ISO 27001 / SOC 2 / DORA mapping. | [![Stars](https://img.shields.io/github/stars/LF3551/human-risk-graph?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/human-risk-graph) |
+| [**awesome-webmcp-sites**](https://github.com/LF3551/awesome-webmcp-sites) | Live websites that give AI agents tools with WebMCP, verified in a browser every week, with an [open dataset and search](https://lf3551.github.io/awesome-webmcp-sites/) of their 1,400+ tools. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-webmcp-sites?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-webmcp-sites) |
+| [**awesome-gcp**](https://github.com/LF3551/awesome-gcp) | Curated Google Cloud tools and resources: GKE, Cloud Run, BigQuery, Vertex AI, Terraform, security and FinOps. Links checked weekly. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-gcp?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-gcp) |
+| [**awesome-wireguard**](https://github.com/LF3551/awesome-wireguard) | Curated, link-checked WireGuard and Tailscale tools: mesh VPNs, self-hosted servers, web UIs, clients and guides. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-wireguard?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-wireguard) |
 | [**Worta**](https://chromewebstore.google.com/detail/worta/glmkbclallhhgjcdojhdhjgkadghbimc) | Chrome extension that teaches you the words you read: translation in context and reviews right on the page. Free, private, 39 languages. | [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/worta/glmkbclallhhgjcdojhdhjgkadghbimc) |
+| **Benchmarks** | Reproducible benchmarks behind my articles: [typescript-7-vs-6-benchmark](https://github.com/LF3551/typescript-7-vs-6-benchmark), [postgres-index-benchmark](https://github.com/LF3551/postgres-index-benchmark), [python-type-checkers-benchmark](https://github.com/LF3551/python-type-checkers-benchmark), [agent-memory-benchmark](https://github.com/LF3551/agent-memory-benchmark), [ai-gateway-benchmark](https://github.com/LF3551/ai-gateway-benchmark), [data-cleaning-benchmark](https://github.com/LF3551/data-cleaning-benchmark), [reverse-proxy-benchmark](https://github.com/LF3551/reverse-proxy-benchmark). | |
 
 New tools and lists show up here first: **[follow @LF3551](https://github.com/LF3551)** to see them, and star the ones that help you.
+
+---
+
+## 🔧 Merged Upstream
+
+Recent contributions merged into widely used open-source projects:
+
+| Project | Change |
+|---|---|
+| [Argo CD](https://github.com/argoproj/argo-cd) ★24.8k | UI: cluster list summaries read through react-query ([#31017](https://github.com/argoproj/argo-cd/pull/31017)) |
+| [gosec](https://github.com/securego/gosec) ★9k | G101 detects OpenSSH and PKCS#8 private keys ([#1823](https://github.com/securego/gosec/pull/1823)); G407 no longer flags `AEAD.Seal` on random-nonce GCM ciphers ([#1846](https://github.com/securego/gosec/pull/1846)) |
+| [go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware) ★6.8k | Retries respect the server's `google.rpc.RetryInfo` delay ([#833](https://github.com/grpc-ecosystem/go-grpc-middleware/pull/833)) |
+| [koanf](https://github.com/knadh/koanf) ★4.3k | Google Cloud Secret Manager provider ([#476](https://github.com/knadh/koanf/pull/476)) |
+| [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) ★2.2k | Project factory: `iam_self_roles` no longer overwrites self-project roles ([#4460](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/pull/4460)) |
+| [GUAC](https://github.com/guacsec/guac) (OpenSSF) ★1.6k | Collects Docker Buildx attestations from OCI image indexes ([#3316](https://github.com/guacsec/guac/pull/3316)) |
+| [go-envconfig](https://github.com/sethvargo/go-envconfig) ★1.2k | Map and slice errors include the item index ([#160](https://github.com/sethvargo/go-envconfig/pull/160)) |
+| [Sigstore Fulcio](https://github.com/sigstore/fulcio) ★0.9k | Docs: how OIDC claims map to the certificate SAN ([#2550](https://github.com/sigstore/fulcio/pull/2550)) |
+| [k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) (Google Cloud) | Dependency-Track and GUAC walkthroughs ([#357](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/357)) |
 
 ---
 
@@ -118,19 +131,6 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 <div align="right">
 
 [**→ Read all articles on alekseialeinikov.com**](https://www.alekseialeinikov.com/en/blog)
-
-</div>
-
----
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lf3551&theme=github-dark-blue&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D" />
-  <img src="https://streak-stats.demolab.com?user=lf3551&theme=default&hide_border=true&background=00000000&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak for LF3551" />
-</picture>
 
 </div>
 
