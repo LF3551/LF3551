@@ -118,11 +118,11 @@ Recent contributions merged into widely used open-source projects:
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**DuckDB 2.0 vs. ClickHouse 26.11, AWS Athena &amp; PostgreSQL 19: 20M-Row Live Benchmark &amp; FinOps Reality**](https://www.alekseialeinikov.com/en/blog/topics/data/duckdb-2-vs-clickhouse-vs-aws-athena-vs-postgresql-benchmark) &nbsp;·&nbsp; <sub>Dec 8, 2026</sub>
+- [**Intel Arc Pro B65 Super vs. RTX 3090, RTX 5090 &amp; Radeon AI PRO R9700: The 32 GB Local AI Reality**](https://www.alekseialeinikov.com/en/blog/topics/lab/intel-arc-pro-b65-super-vs-rtx-3090-vs-rtx-5090-local-ai) &nbsp;·&nbsp; <sub>Dec 8, 2026</sub>
 - [**AI Agent Memory: Mem0 vs Letta vs Zep vs Postgres &amp; SQLite FTS5**](https://www.alekseialeinikov.com/en/blog/topics/ai/ai-agent-memory-mem0-vs-letta-vs-zep-vs-postgres) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub>
 - [**Qwen 4 &lpar;Qwen4-35B-A3B&rpar;: Benchmarks, VRAM &amp; Local Setup**](https://www.alekseialeinikov.com/en/blog/topics/ai/qwen-4-35b-a3b-explained-benchmarks-vram-local-setup) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub>
-- [**UniFi Cloud Gateway Fiber &lpar;UCG-Fiber&rpar;: 10G Routing, PPPoE &amp; Hidden TCO**](https://www.alekseialeinikov.com/en/blog/topics/lab/ubiquiti-unifi-cloud-gateway-fiber-ucg-fiber-analysis) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub>
-- [**Caddy vs. NGINX vs. Traefik: Docker Production Benchmark &amp; Config Guide**](https://www.alekseialeinikov.com/en/blog/topics/devops/caddy-vs-nginx-vs-traefik-docker-production) &nbsp;·&nbsp; <sub>Dec 6, 2026</sub>
-- [**Minisforum N5 Pro vs. UGREEN DXP4800 Plus vs. Synology DS925+: Which 4–5 Bay NAS Actually Fits Your Homelab?**](https://www.alekseialeinikov.com/en/blog/topics/lab/minisforum-n5-pro-vs-ugreen-dxp4800-plus-vs-synology-ds925-plus) &nbsp;·&nbsp; <sub>Dec 6, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**UniFi Cloud Gateway Fiber &lpar;UCG-Fiber&rpar;: 10G Routing, PPPoE &amp; Hidden TCO**](https://www.alekseialeinikov.com/en/blog/topics/lab/ubiquiti-unifi-cloud-gateway-fiber-ucg-fiber-analysis) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
