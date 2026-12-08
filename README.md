@@ -121,12 +121,7 @@ Recent contributions merged into widely used open-source projects:
 - [**Qwen 4 &lpar;Qwen4-35B-A3B&rpar;: Benchmarks, VRAM &amp; Local Setup**](https://www.alekseialeinikov.com/en/blog/topics/ai/qwen-4-35b-a3b-explained-benchmarks-vram-local-setup) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub>
 - [**UniFi Cloud Gateway Fiber &lpar;UCG-Fiber&rpar;: 10G Routing, PPPoE &amp; Hidden TCO**](https://www.alekseialeinikov.com/en/blog/topics/lab/ubiquiti-unifi-cloud-gateway-fiber-ucg-fiber-analysis) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub>
 - [**Caddy vs. NGINX vs. Traefik: Docker Production Benchmark &amp; Config Guide**](https://www.alekseialeinikov.com/en/blog/topics/devops/caddy-vs-nginx-vs-traefik-docker-production) &nbsp;·&nbsp; <sub>Dec 6, 2026</sub>
-- [**Minisforum N5 Pro vs. UGREEN DXP4800 Plus vs. Synology DS925+: Which 4–5 Bay NAS Actually Fits Your Homelab?**](https://www.alekseialeinikov.com/en/blog/topics/lab/minisforum-n5-pro-vs-ugreen-dxp4800-plus-vs-synology-ds925-plus) &nbsp;·&nbsp; <sub>Dec 6, 2026</sub>
-- [**Auditing P-256 and Curve25519 Keys Across SSH, PGP, JWT, and Kubernetes &lpar;Plus OpenSSH PQC&rpar;**](https://www.alekseialeinikov.com/en/blog/topics/security/audit-p256-curve25519-keys-ssh-kubernetes-jwt-pqc-guide) &nbsp;·&nbsp; <sub>Dec 5, 2026</sub>
-- [**External Secrets Operator in Kubernetes: ClusterSecretStore, Rotation &amp; GitOps Guide**](https://www.alekseialeinikov.com/en/blog/topics/devops/external-secrets-operator-kubernetes-secrets-manager-guide) &nbsp;·&nbsp; <sub>Dec 4, 2026</sub>
-- [**10GbE Home Network: SFP+ &lpar;Fiber &amp; DAC&rpar; vs. 10GBASE-T &lpar;RJ45&rpar; — Power, Heat &amp; PCIe Lanes**](https://www.alekseialeinikov.com/en/blog/topics/lab/10gbe-home-network-sfp-plus-vs-10gbase-t) &nbsp;·&nbsp; <sub>Dec 4, 2026</sub>
-- [**Self-Hosted vs Managed Cloud Browser: Simplify Playwright Infrastructure**](https://www.alekseialeinikov.com/en/blog/topics/devops/self-hosted-playwright-vs-managed-cloud-browser-surfsky) &nbsp;·&nbsp; <sub>Dec 3, 2026</sub>
-- [**MCP Server Security Best Practices: 53% of 8,774 Remote Servers Have Zero Auth**](https://www.alekseialeinikov.com/en/blog/topics/security/mcp-server-security-best-practices-oauth-2026) &nbsp;·&nbsp; <sub>Dec 2, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Minisforum N5 Pro vs. UGREEN DXP4800 Plus vs. Synology DS925+: Which 4–5 Bay NAS Actually Fits Your Homelab?**](https://www.alekseialeinikov.com/en/blog/topics/lab/minisforum-n5-pro-vs-ugreen-dxp4800-plus-vs-synology-ds925-plus) &nbsp;·&nbsp; <sub>Dec 6, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
