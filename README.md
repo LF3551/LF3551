@@ -100,6 +100,8 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Nano Banana 3 vs. FLUX.2, GPT Image, Recraft V4 &amp; Ideogram: Layered SVG, 8K API &amp; Production Pricing**](https://www.alekseialeinikov.com/en/blog/topics/ai/nano-banana-3-vs-flux-2-gpt-image-recraft-api-review) &nbsp;·&nbsp; <sub>Dec 9, 2026</sub>
+- [**Cloudflare CLI &lpar;cf&rpar; 1.0 vs. Wrangler 4 &amp; Cloudflare MCP: 3,125-Command Benchmark &amp; AI Agent Reality**](https://www.alekseialeinikov.com/en/blog/topics/cloud/cloudflare-cli-cf-vs-wrangler-vs-mcp-benchmark) &nbsp;·&nbsp; <sub>Dec 9, 2026</sub>
 - [**DuckDB 2.0 vs. ClickHouse 26.11, AWS Athena &amp; PostgreSQL 19: 20M-Row Live Benchmark &amp; FinOps Reality**](https://www.alekseialeinikov.com/en/blog/topics/data/duckdb-2-vs-clickhouse-vs-aws-athena-vs-postgresql-benchmark) &nbsp;·&nbsp; <sub>Dec 8, 2026</sub>
 - [**Intel Arc Pro B65 Super vs. RTX 3090, RTX 5090 &amp; Radeon AI PRO R9700: The 32 GB Local AI Reality**](https://www.alekseialeinikov.com/en/blog/topics/lab/intel-arc-pro-b65-super-vs-rtx-3090-vs-rtx-5090-local-ai) &nbsp;·&nbsp; <sub>Dec 8, 2026</sub>
 - [**AI Agent Memory: Mem0 vs Letta vs Zep vs Postgres &amp; SQLite FTS5**](https://www.alekseialeinikov.com/en/blog/topics/ai/ai-agent-memory-mem0-vs-letta-vs-zep-vs-postgres) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub>
@@ -107,9 +109,7 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 - [**UniFi Cloud Gateway Fiber &lpar;UCG-Fiber&rpar;: 10G Routing, PPPoE &amp; Hidden TCO**](https://www.alekseialeinikov.com/en/blog/topics/lab/ubiquiti-unifi-cloud-gateway-fiber-ucg-fiber-analysis) &nbsp;·&nbsp; <sub>Dec 7, 2026</sub>
 - [**Caddy vs. NGINX vs. Traefik: Docker Production Benchmark &amp; Config Guide**](https://www.alekseialeinikov.com/en/blog/topics/devops/caddy-vs-nginx-vs-traefik-docker-production) &nbsp;·&nbsp; <sub>Dec 6, 2026</sub>
 - [**Minisforum N5 Pro vs. UGREEN DXP4800 Plus vs. Synology DS925+: Which 4–5 Bay NAS Actually Fits Your Homelab?**](https://www.alekseialeinikov.com/en/blog/topics/lab/minisforum-n5-pro-vs-ugreen-dxp4800-plus-vs-synology-ds925-plus) &nbsp;·&nbsp; <sub>Dec 6, 2026</sub>
-- [**Auditing P-256 and Curve25519 Keys Across SSH, PGP, JWT, and Kubernetes &lpar;Plus OpenSSH PQC&rpar;**](https://www.alekseialeinikov.com/en/blog/topics/security/audit-p256-curve25519-keys-ssh-kubernetes-jwt-pqc-guide) &nbsp;·&nbsp; <sub>Dec 5, 2026</sub>
-- [**External Secrets Operator in Kubernetes: ClusterSecretStore, Rotation &amp; GitOps Guide**](https://www.alekseialeinikov.com/en/blog/topics/devops/external-secrets-operator-kubernetes-secrets-manager-guide) &nbsp;·&nbsp; <sub>Dec 4, 2026</sub>
-- [**10GbE Home Network: SFP+ &lpar;Fiber &amp; DAC&rpar; vs. 10GBASE-T &lpar;RJ45&rpar; — Power, Heat &amp; PCIe Lanes**](https://www.alekseialeinikov.com/en/blog/topics/lab/10gbe-home-network-sfp-plus-vs-10gbase-t) &nbsp;·&nbsp; <sub>Dec 4, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Auditing P-256 and Curve25519 Keys Across SSH, PGP, JWT, and Kubernetes &lpar;Plus OpenSSH PQC&rpar;**](https://www.alekseialeinikov.com/en/blog/topics/security/audit-p256-curve25519-keys-ssh-kubernetes-jwt-pqc-guide) &nbsp;·&nbsp; <sub>Dec 5, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
