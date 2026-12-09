@@ -65,6 +65,7 @@ Recent contributions merged into widely used open-source projects:
 | [koanf](https://github.com/knadh/koanf) ★4.3k | Google Cloud Secret Manager provider ([#476](https://github.com/knadh/koanf/pull/476)) |
 | [Cloud Foundation Fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric) ★2.2k | Project factory: `iam_self_roles` no longer overwrites self-project roles ([#4460](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/pull/4460)) |
 | [GUAC](https://github.com/guacsec/guac) (OpenSSF) ★1.6k | Collects Docker Buildx attestations from OCI image indexes ([#3316](https://github.com/guacsec/guac/pull/3316)) |
+| [terraform-google-kubernetes-engine](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine) ★1.3k | Added `maintenance_policy.disruption_budget` controls across standard, private, beta, Autopilot and safer-cluster GKE modules ([#2702](https://github.com/terraform-google-modules/terraform-google-kubernetes-engine/pull/2702)) |
 | [go-envconfig](https://github.com/sethvargo/go-envconfig) ★1.2k | Map and slice errors include the item index ([#160](https://github.com/sethvargo/go-envconfig/pull/160)) |
 | [Sigstore Fulcio](https://github.com/sigstore/fulcio) ★0.9k | Docs: how OIDC claims map to the certificate SAN ([#2550](https://github.com/sigstore/fulcio/pull/2550)) |
 | [k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom) (Google Cloud) | Dependency-Track and GUAC walkthroughs ([#357](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/357)) |
