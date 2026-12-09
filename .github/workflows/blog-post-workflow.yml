@@ -21,7 +21,7 @@ jobs:
               uses: gautamkrishnar/blog-post-workflow@v1
               with:
                   feed_list: "https://www.alekseialeinikov.com/feed-en.xml"
-                  max_post_count: 5
+                  max_post_count: 10
                   template: "$newline- [**$title**]($url) &nbsp;·&nbsp; <sub>$date</sub>"
                   date_format: "mmm d, yyyy"
                   commit_message: "chore: update latest blog posts"
