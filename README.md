@@ -100,16 +100,16 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Home Assistant MCP Server, Tested: What an AI Agent Can Do in Your Home**](https://www.alekseialeinikov.com/en/blog/topics/security/home-assistant-mcp-server-what-ai-agent-can-do) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
+- [**TRACE Act, Line by Line: Which Open-Weight Models Would Need KYC**](https://www.alekseialeinikov.com/en/blog/topics/ai/trace-act-open-weight-models-what-it-covers) &nbsp;·&nbsp; <sub>Dec 12, 2026</sub>
+- [**GPT-6.3 Astra vs Claude Fable 5.2: Same $8/$40 Price, a 4.3× Smaller Bill**](https://www.alekseialeinikov.com/en/blog/topics/ai/gpt-6-3-astra-vs-claude-fable-5-2-benchmarks-pricing) &nbsp;·&nbsp; <sub>Dec 12, 2026</sub>
 - [**OCuLink eGPU vs. Thunderbolt 4, USB4 &amp; TB5: RTX 3090 + Mini PC for Local LLMs**](https://www.alekseialeinikov.com/en/blog/topics/lab/oculink-vs-thunderbolt-egpu-rtx-3090-local-llm) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub>
 - [**Saga Pattern Explained: Orchestration vs. Choreography, Compensating Transactions &amp; Semantic Locks**](https://www.alekseialeinikov.com/en/blog/topics/architecture/saga-pattern-orchestration-vs-choreography-compensating-transactions) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub>
 - [**Gemini Transcribe 1 &amp; Live 1 Benchmark: 8-Hour Audio Math, 2.2% WER, API Traps &amp; Whisper vs. Deepgram Nova-3 &amp; Scribe**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-transcribe-1-vs-whisper-deepgram-nova-3-scribe-api-benchmark) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub>
 - [**OPNsense vs. pfSense vs. OpenWrt: N100, PPPoE, WireGuard &amp; Hardware Reality**](https://www.alekseialeinikov.com/en/blog/topics/lab/opnsense-vs-pfsense-vs-openwrt-hardware-benchmark) &nbsp;·&nbsp; <sub>Dec 10, 2026</sub>
 - [**PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey &amp; PgDog**](https://www.alekseialeinikov.com/en/blog/topics/data/postgresql-connection-pooling-pgbouncer-pgpool-odyssey) &nbsp;·&nbsp; <sub>Dec 10, 2026</sub>
 - [**OpenAI Dots &lpar;ChatGPT Dots&rpar; Explained: Architecture, $20–$500 Pricing, Enterprise Security &amp; OpenClaw Comparison**](https://www.alekseialeinikov.com/en/blog/topics/ai/openai-dots-chatgpt-dots-explained-pricing-security-vs-openclaw) &nbsp;·&nbsp; <sub>Dec 10, 2026</sub>
-- [**Nano Banana 3 vs. FLUX.2, GPT Image, Recraft V4 &amp; Ideogram: Layered SVG, 8K API &amp; Production Pricing**](https://www.alekseialeinikov.com/en/blog/topics/ai/nano-banana-3-vs-flux-2-gpt-image-recraft-api-review) &nbsp;·&nbsp; <sub>Dec 9, 2026</sub>
-- [**Cloudflare CLI &lpar;cf&rpar; 1.0 vs. Wrangler 4 &amp; Cloudflare MCP: 3,125-Command Benchmark &amp; AI Agent Reality**](https://www.alekseialeinikov.com/en/blog/topics/cloud/cloudflare-cli-cf-vs-wrangler-vs-mcp-benchmark) &nbsp;·&nbsp; <sub>Dec 9, 2026</sub>
-- [**DuckDB 2.0 vs. ClickHouse 26.11, AWS Athena &amp; PostgreSQL 19: 20M-Row Live Benchmark &amp; FinOps Reality**](https://www.alekseialeinikov.com/en/blog/topics/data/duckdb-2-vs-clickhouse-vs-aws-athena-vs-postgresql-benchmark) &nbsp;·&nbsp; <sub>Dec 8, 2026</sub>
-- [**Intel Arc Pro B65 Super vs. RTX 3090, RTX 5090 &amp; Radeon AI PRO R9700: The 32 GB Local AI Reality**](https://www.alekseialeinikov.com/en/blog/topics/lab/intel-arc-pro-b65-super-vs-rtx-3090-vs-rtx-5090-local-ai) &nbsp;·&nbsp; <sub>Dec 8, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Nano Banana 3 vs. FLUX.2, GPT Image, Recraft V4 &amp; Ideogram: Layered SVG, 8K API &amp; Production Pricing**](https://www.alekseialeinikov.com/en/blog/topics/ai/nano-banana-3-vs-flux-2-gpt-image-recraft-api-review) &nbsp;·&nbsp; <sub>Dec 9, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
