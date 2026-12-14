@@ -22,7 +22,7 @@ Currently designing and operating production GCP platforms in an enterprise envi
 **Recognition**
 
 ![Ambassador](https://img.shields.io/badge/Google_Cloud_Ambassador-Infrastructure-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP_Professional-5×_Certified-34A853?style=flat-square&logo=googlecloud&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP_Professional-6×_Certified-34A853?style=flat-square&logo=googlecloud&logoColor=white)
 ![Product Expert](https://img.shields.io/badge/Google-Product_Expert-EA4335?style=flat-square&logo=google&logoColor=white)
 ![Security Champion](https://img.shields.io/badge/Google_Cloud_Security-Champion-1A73E8?style=flat-square&logo=googlecloud&logoColor=white)
 ![CCSK](https://img.shields.io/badge/CSA-CCSK_v5-7D3C98?style=flat-square&logoColor=white)
