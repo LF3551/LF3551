@@ -100,16 +100,16 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Google Cloud Professional Agentic Architect: Exam, Labs, and Honest 6× GCP Verdict**](https://www.alekseialeinikov.com/en/blog/topics/career/google-cloud-professional-agentic-architect-exam-guide) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
+- [**AI Sycophancy and Psychological Safety in Engineering Teams**](https://www.alekseialeinikov.com/en/blog/topics/career/ai-sycophancy-psychological-safety-engineering-teams) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
+- [**API Gateway Streaming for AI Agents: SSE, WebSockets, gRPC &amp; Why Proxies Silently Freeze Token Streams**](https://www.alekseialeinikov.com/en/blog/topics/cloud/api-gateway-streaming-sse-websockets-grpc-ai-gateway) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
 - [**The Psychology of Blame Shifting in Engineering Teams**](https://www.alekseialeinikov.com/en/blog/topics/career/psychology-of-blame-shifting-engineering-teams) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
 - [**AirPods Live Translation vs Google Translate: 9 Languages vs 70, and a List That Stopped Growing**](https://www.alekseialeinikov.com/en/blog/topics/ai/airpods-live-translation-vs-google-translate-languages) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
 - [**Claude Duet Explained: What It Costs You, What It Can Touch, and Why Europe Waits**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-duet-explained-limits-security-europe) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
 - [**Home Assistant MCP Server, Tested: What an AI Agent Can Do in Your Home**](https://www.alekseialeinikov.com/en/blog/topics/security/home-assistant-mcp-server-what-ai-agent-can-do) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
 - [**TRACE Act, Line by Line: Which Open-Weight Models Would Need KYC**](https://www.alekseialeinikov.com/en/blog/topics/ai/trace-act-open-weight-models-what-it-covers) &nbsp;·&nbsp; <sub>Dec 12, 2026</sub>
 - [**GPT-6.3 Astra vs Claude Fable 5.2: Same $8/$40 Price, a 4.3× Smaller Bill**](https://www.alekseialeinikov.com/en/blog/topics/ai/gpt-6-3-astra-vs-claude-fable-5-2-benchmarks-pricing) &nbsp;·&nbsp; <sub>Dec 12, 2026</sub>
-- [**OCuLink eGPU vs. Thunderbolt 4, USB4 &amp; TB5: RTX 3090 + Mini PC for Local LLMs**](https://www.alekseialeinikov.com/en/blog/topics/lab/oculink-vs-thunderbolt-egpu-rtx-3090-local-llm) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub>
-- [**Saga Pattern Explained: Orchestration vs. Choreography, Compensating Transactions &amp; Semantic Locks**](https://www.alekseialeinikov.com/en/blog/topics/architecture/saga-pattern-orchestration-vs-choreography-compensating-transactions) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub>
-- [**Gemini Transcribe 1 &amp; Live 1 Benchmark: 8-Hour Audio Math, 2.2% WER, API Traps &amp; Whisper vs. Deepgram Nova-3 &amp; Scribe**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-transcribe-1-vs-whisper-deepgram-nova-3-scribe-api-benchmark) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub>
-- [**OPNsense vs. pfSense vs. OpenWrt: N100, PPPoE, WireGuard &amp; Hardware Reality**](https://www.alekseialeinikov.com/en/blog/topics/lab/opnsense-vs-pfsense-vs-openwrt-hardware-benchmark) &nbsp;·&nbsp; <sub>Dec 10, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**OCuLink eGPU vs. Thunderbolt 4, USB4 &amp; TB5: RTX 3090 + Mini PC for Local LLMs**](https://www.alekseialeinikov.com/en/blog/topics/lab/oculink-vs-thunderbolt-egpu-rtx-3090-local-llm) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
