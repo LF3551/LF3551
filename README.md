@@ -100,16 +100,16 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Google Lyria 4 Explained: Plan-First Stem Editing, $0.10 API Traps, Flow Music &amp; Suno vs. Udio**](https://www.alekseialeinikov.com/en/blog/topics/ai/google-lyria-4-explained-stem-editing-api-pricing-vs-suno-udio) &nbsp;·&nbsp; <sub>Dec 16, 2026</sub>
+- [**Who Can Ship It Alone? Measuring Two-Person Control &amp; Dormant Authority Across Top PyPI Packages**](https://www.alekseialeinikov.com/en/blog/topics/security/pypi-supply-chain-security-two-person-rule-study) &nbsp;·&nbsp; <sub>Dec 16, 2026</sub>
+- [**Google Gemini Agent Explained: Free 15-Task Quota, Cloud MicroVMs, Workspace Minis &amp; OpenAI Dots Comparison**](https://www.alekseialeinikov.com/en/blog/topics/ai/google-gemini-agent-explained-limits-security-vs-openai-dots) &nbsp;·&nbsp; <sub>Dec 16, 2026</sub>
+- [**PostgreSQL Switched Leader — Why Are Writes Still Failing? Patroni, HAProxy &amp; PgBouncer Guide**](https://www.alekseialeinikov.com/en/blog/topics/data/postgresql-patroni-failover-read-only-writes) &nbsp;·&nbsp; <sub>Dec 16, 2026</sub>
 - [**DeepSeek-V4.1-Flash-1214 Explained: Native Computer Use, Parallel Tool Calls, and the Real Agent Bill**](https://www.alekseialeinikov.com/en/blog/topics/ai/deepseek-v4-1-flash-1214-computer-use-benchmarks-pricing) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
 - [**AdGuard Home vs. Pi-hole: Encrypted DNS, Unbound, and the Router Traps Nobody Warns You About**](https://www.alekseialeinikov.com/en/blog/topics/security/adguard-home-vs-pihole-home-network-dns) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
 - [**Cognitive Load in Software: What It Is, Why Your Linter Misses It, and How to Cut It**](https://www.alekseialeinikov.com/en/blog/topics/career/cognitive-load-in-software-development) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
 - [**Google Cloud Professional Agentic Architect: Exam, Labs, and Honest 6× GCP Verdict**](https://www.alekseialeinikov.com/en/blog/topics/career/google-cloud-professional-agentic-architect-exam-guide) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
 - [**AI Sycophancy and Psychological Safety in Engineering Teams**](https://www.alekseialeinikov.com/en/blog/topics/career/ai-sycophancy-psychological-safety-engineering-teams) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
-- [**API Gateway Streaming for AI Agents: SSE, WebSockets, gRPC &amp; Why Proxies Silently Freeze Token Streams**](https://www.alekseialeinikov.com/en/blog/topics/cloud/api-gateway-streaming-sse-websockets-grpc-ai-gateway) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
-- [**The Psychology of Blame Shifting in Engineering Teams**](https://www.alekseialeinikov.com/en/blog/topics/career/psychology-of-blame-shifting-engineering-teams) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
-- [**AirPods Live Translation vs Google Translate: 9 Languages vs 70, and a List That Stopped Growing**](https://www.alekseialeinikov.com/en/blog/topics/ai/airpods-live-translation-vs-google-translate-languages) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
-- [**Claude Duet Explained: What It Costs You, What It Can Touch, and Why Europe Waits**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-duet-explained-limits-security-europe) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
-- [**Home Assistant MCP Server, Tested: What an AI Agent Can Do in Your Home**](https://www.alekseialeinikov.com/en/blog/topics/security/home-assistant-mcp-server-what-ai-agent-can-do) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**API Gateway Streaming for AI Agents: SSE, WebSockets, gRPC &amp; Why Proxies Silently Freeze Token Streams**](https://www.alekseialeinikov.com/en/blog/topics/cloud/api-gateway-streaming-sse-websockets-grpc-ai-gateway) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
