@@ -100,16 +100,16 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**DeepSeek-V4.1-Flash-1214 Explained: Native Computer Use, Parallel Tool Calls, and the Real Agent Bill**](https://www.alekseialeinikov.com/en/blog/topics/ai/deepseek-v4-1-flash-1214-computer-use-benchmarks-pricing) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
+- [**AdGuard Home vs. Pi-hole: Encrypted DNS, Unbound, and the Router Traps Nobody Warns You About**](https://www.alekseialeinikov.com/en/blog/topics/security/adguard-home-vs-pihole-home-network-dns) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
+- [**Cognitive Load in Software: What It Is, Why Your Linter Misses It, and How to Cut It**](https://www.alekseialeinikov.com/en/blog/topics/career/cognitive-load-in-software-development) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
 - [**Google Cloud Professional Agentic Architect: Exam, Labs, and Honest 6× GCP Verdict**](https://www.alekseialeinikov.com/en/blog/topics/career/google-cloud-professional-agentic-architect-exam-guide) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
 - [**AI Sycophancy and Psychological Safety in Engineering Teams**](https://www.alekseialeinikov.com/en/blog/topics/career/ai-sycophancy-psychological-safety-engineering-teams) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
 - [**API Gateway Streaming for AI Agents: SSE, WebSockets, gRPC &amp; Why Proxies Silently Freeze Token Streams**](https://www.alekseialeinikov.com/en/blog/topics/cloud/api-gateway-streaming-sse-websockets-grpc-ai-gateway) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
 - [**The Psychology of Blame Shifting in Engineering Teams**](https://www.alekseialeinikov.com/en/blog/topics/career/psychology-of-blame-shifting-engineering-teams) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
 - [**AirPods Live Translation vs Google Translate: 9 Languages vs 70, and a List That Stopped Growing**](https://www.alekseialeinikov.com/en/blog/topics/ai/airpods-live-translation-vs-google-translate-languages) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
 - [**Claude Duet Explained: What It Costs You, What It Can Touch, and Why Europe Waits**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-duet-explained-limits-security-europe) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
-- [**Home Assistant MCP Server, Tested: What an AI Agent Can Do in Your Home**](https://www.alekseialeinikov.com/en/blog/topics/security/home-assistant-mcp-server-what-ai-agent-can-do) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub>
-- [**TRACE Act, Line by Line: Which Open-Weight Models Would Need KYC**](https://www.alekseialeinikov.com/en/blog/topics/ai/trace-act-open-weight-models-what-it-covers) &nbsp;·&nbsp; <sub>Dec 12, 2026</sub>
-- [**GPT-6.3 Astra vs Claude Fable 5.2: Same $8/$40 Price, a 4.3× Smaller Bill**](https://www.alekseialeinikov.com/en/blog/topics/ai/gpt-6-3-astra-vs-claude-fable-5-2-benchmarks-pricing) &nbsp;·&nbsp; <sub>Dec 12, 2026</sub>
-- [**OCuLink eGPU vs. Thunderbolt 4, USB4 &amp; TB5: RTX 3090 + Mini PC for Local LLMs**](https://www.alekseialeinikov.com/en/blog/topics/lab/oculink-vs-thunderbolt-egpu-rtx-3090-local-llm) &nbsp;·&nbsp; <sub>Dec 11, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Home Assistant MCP Server, Tested: What an AI Agent Can Do in Your Home**](https://www.alekseialeinikov.com/en/blog/topics/security/home-assistant-mcp-server-what-ai-agent-can-do) &nbsp;·&nbsp; <sub>Dec 13, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
