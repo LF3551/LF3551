@@ -100,6 +100,8 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**vLLM vs llama.cpp: 4.3× the Throughput, the Same Quality**](https://www.alekseialeinikov.com/en/blog/topics/ai/vllm-vs-llama-cpp-speed-quality-benchmark) &nbsp;·&nbsp; <sub>Dec 17, 2026</sub>
+- [**Gemini Decision 2 vs Jev: Price, Speed and the 0.99 Threshold Trap**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-decision-2-vs-jev-price-tests-migration) &nbsp;·&nbsp; <sub>Dec 17, 2026</sub>
 - [**Google Lyria 4 Explained: Plan-First Stem Editing, $0.10 API Traps, Flow Music &amp; Suno vs. Udio**](https://www.alekseialeinikov.com/en/blog/topics/ai/google-lyria-4-explained-stem-editing-api-pricing-vs-suno-udio) &nbsp;·&nbsp; <sub>Dec 16, 2026</sub>
 - [**Who Can Ship It Alone? Measuring Two-Person Control &amp; Dormant Authority Across Top PyPI Packages**](https://www.alekseialeinikov.com/en/blog/topics/security/pypi-supply-chain-security-two-person-rule-study) &nbsp;·&nbsp; <sub>Dec 16, 2026</sub>
 - [**Google Gemini Agent Explained: Free 15-Task Quota, Cloud MicroVMs, Workspace Minis &amp; OpenAI Dots Comparison**](https://www.alekseialeinikov.com/en/blog/topics/ai/google-gemini-agent-explained-limits-security-vs-openai-dots) &nbsp;·&nbsp; <sub>Dec 16, 2026</sub>
@@ -107,9 +109,7 @@ New tools and lists show up here first: **[follow @LF3551](https://github.com/LF
 - [**DeepSeek-V4.1-Flash-1214 Explained: Native Computer Use, Parallel Tool Calls, and the Real Agent Bill**](https://www.alekseialeinikov.com/en/blog/topics/ai/deepseek-v4-1-flash-1214-computer-use-benchmarks-pricing) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
 - [**AdGuard Home vs. Pi-hole: Encrypted DNS, Unbound, and the Router Traps Nobody Warns You About**](https://www.alekseialeinikov.com/en/blog/topics/security/adguard-home-vs-pihole-home-network-dns) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
 - [**Cognitive Load in Software: What It Is, Why Your Linter Misses It, and How to Cut It**](https://www.alekseialeinikov.com/en/blog/topics/career/cognitive-load-in-software-development) &nbsp;·&nbsp; <sub>Dec 15, 2026</sub>
-- [**Google Cloud Professional Agentic Architect: Exam, Labs, and Honest 6× GCP Verdict**](https://www.alekseialeinikov.com/en/blog/topics/career/google-cloud-professional-agentic-architect-exam-guide) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
-- [**AI Sycophancy and Psychological Safety in Engineering Teams**](https://www.alekseialeinikov.com/en/blog/topics/career/ai-sycophancy-psychological-safety-engineering-teams) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub>
-- [**API Gateway Streaming for AI Agents: SSE, WebSockets, gRPC &amp; Why Proxies Silently Freeze Token Streams**](https://www.alekseialeinikov.com/en/blog/topics/cloud/api-gateway-streaming-sse-websockets-grpc-ai-gateway) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Google Cloud Professional Agentic Architect: Exam, Labs, and Honest 6× GCP Verdict**](https://www.alekseialeinikov.com/en/blog/topics/career/google-cloud-professional-agentic-architect-exam-guide) &nbsp;·&nbsp; <sub>Dec 14, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
