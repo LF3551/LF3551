@@ -57,21 +57,25 @@ New tools and lists show up here first. Star the ones that help you.
   <tr>
     <td width="50%" valign="top">
       <h3>Platform Engineering on Google Cloud</h3>
-      Multi-region GKE platforms in production: secure-by-default foundations, GitOps promotion with Argo CD and reusable Terraform modules shared across environments.
+      Built and run Deutsche Telekom's first production Google Cloud platform: multi-region, active-active GKE that carried <b>FIFA World Cup 2026 peak traffic (12,000+ req/s)</b> and passed an independent DDoS resilience test. Secure-by-default foundations, GitOps promotion with Argo CD and reusable Terraform modules shared across environments.<br><br>
+      Google Cloud is my platform of choice, and I deliver on <b>AWS</b> and <b>Azure</b> as well: a cross-cloud FinOps review I led (GCP, AWS, Azure) cut cloud spend by <b>40%</b> with SLOs intact.
     </td>
     <td width="50%" valign="top">
       <h3>Cloud Security</h3>
-      Zero Trust access, supply-chain integrity and policy as code, built into the platform from day one rather than added afterwards.
+      <b>Google Cloud Security Champion</b> and one of <b>41 Google Cloud Ambassadors for Infrastructure</b> worldwide, recognised among Google Cloud's Top Global Ambassadors (December 2026).<br><br>
+      Zero Trust and least-privilege IAM (Workload Identity Federation, Org Policies), VPC Service Controls, Cloud Armor WAF and DDoS protection, Cloud KMS / CMEK, supply-chain integrity (Binary Authorization, Sigstore, SLSA) and policy as code, built into the platform from day one rather than added afterwards. Threat modeling, architecture reviews and audit-ready controls aligned with <b>ISO/IEC 27001</b>, <b>NIS-2</b> and the <b>EU AI Act</b>. CSA certified: CCSK, CCZT, TAISE.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Reliability &amp; Observability</h3>
-      SLOs and alerting with clear ownership, incident runbooks and services that degrade gracefully under load.
+      SLO-based alerting with clear ownership, on-call and incident runbooks. Full-stack observability with Cloud Monitoring, Cloud Logging and OpenTelemetry tracing, plus SIEM forwarding for security events.<br><br>
+      Resilience that is tested, not assumed: cross-region failover drills, backups with documented RPO/RTO, and services that degrade gracefully under load, proven at World Cup peak.
     </td>
     <td width="50%" valign="top">
       <h3>Software Engineering</h3>
-      Libraries, services and developer tools in Go, Python and TypeScript, shipped with tests, signed releases and documentation.
+      Libraries, services and developer tools in <b>Python</b>, <b>Go</b>, <b>TypeScript</b> and <b>JavaScript</b>, shipped with tests, signed releases and documentation.<br><br>
+      Open-source contributor to <a href="https://github.com/GoogleCloudPlatform/k8s-aibom">GoogleCloudPlatform/k8s-aibom</a>, and author of the security and AI-agent tools listed above.
     </td>
   </tr>
 </table>
@@ -81,17 +85,19 @@ New tools and lists show up here first. Star the ones that help you.
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=gcp,kubernetes,terraform,docker,githubactions,prometheus,grafana,go,python,ts&perline=10" alt="Google Cloud, Kubernetes, Terraform, Docker, GitHub Actions, Prometheus, Grafana, Go, Python, TypeScript" />
+  <img src="https://skillicons.dev/icons?i=gcp,aws,azure,kubernetes,terraform,docker,githubactions,prometheus,grafana,python,go,ts,js&perline=13" alt="Google Cloud, AWS, Azure, Kubernetes, Terraform, Docker, GitHub Actions, Prometheus, Grafana, Python, Go, TypeScript, JavaScript" />
 </p>
 
 | Area | Tools |
 |---|---|
 | **Google Cloud** | GKE, IAM, VPC, Cloud Armor, Binary Authorization, Cloud Run, Security Command Center, Vertex AI |
 | **Platform & IaC** | Kubernetes, Terraform, Argo CD (GitOps), Helm, GitHub Actions, GitLab CI |
-| **Security** | Zero Trust, Workload Identity Federation, OPA, Kyverno, Sigstore, SLSA, gosec |
+| **Security** | Zero Trust, IAM, Workload Identity Federation, VPC Service Controls, Cloud Armor, Cloud KMS, OPA, Kyverno, Sigstore, SLSA, gosec |
+| **Compliance** | ISO/IEC 27001, NIS-2, EU AI Act, threat modeling, security architecture reviews |
 | **Observability** | Prometheus, Grafana, OpenTelemetry, Cloud Monitoring |
-| **Languages** | Go, Python, TypeScript, JavaScript, Bash |
-| **Also worked with** | AWS, Azure, PostgreSQL, MongoDB, Redis, Astro |
+| **Languages** | Python, Go, TypeScript, JavaScript, Bash |
+| **Other clouds** | AWS, Azure, OpenStack |
+| **Also worked with** | Cloud Spanner, PostgreSQL, MongoDB, Redis, Astro |
 
 ---
 
