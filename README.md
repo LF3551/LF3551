@@ -56,9 +56,9 @@ New tools and lists show up here first. Star the ones that help you.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Platform Engineering on Google Cloud</h3>
-      Built and run Deutsche Telekom's first production Google Cloud platform: multi-region, active-active GKE that carried <b>FIFA World Cup 2026 peak traffic (12,000+ req/s)</b> and passed an independent DDoS resilience test. Secure-by-default foundations, GitOps promotion with Argo CD and reusable Terraform modules shared across environments.<br><br>
-      Google Cloud is my platform of choice, and I deliver on <b>AWS</b> and <b>Azure</b> as well: a cross-cloud FinOps review I led (GCP, AWS, Azure) cut cloud spend by <b>40%</b> with SLOs intact.
+      <h3>Multi-Cloud Platform Engineering</h3>
+      I design cloud platforms that hold under World Cup-scale peaks: multi-region, active-active Kubernetes, secure-by-default landing zones, GitOps promotion with Argo CD and reusable Terraform modules across environments.<br><br>
+      <b>Google Cloud first</b> (6× Professional certified), with production delivery on <b>AWS</b>, <b>Azure</b> and <b>OpenStack</b>. I pick the right service per workload, not per vendor, and keep the bill honest: a cross-cloud FinOps review I led cut spend by <b>40%</b> with SLOs intact.
     </td>
     <td width="50%" valign="top">
       <h3>Cloud Security</h3>
