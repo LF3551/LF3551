@@ -75,7 +75,7 @@ New tools and lists show up here first. Star the ones that help you.
     <td width="50%" valign="top">
       <h3>Software Engineering</h3>
       Libraries, services and developer tools in <b>Python</b>, <b>Go</b>, <b>TypeScript</b> and <b>JavaScript</b>, shipped with tests, signed releases and documentation.<br><br>
-      Open-source contributor to <a href="https://github.com/GoogleCloudPlatform/k8s-aibom">GoogleCloudPlatform/k8s-aibom</a>, and author of the security and AI-agent tools listed above.
+      Active open-source contributor across the cloud-native, security and AI ecosystems, and maintainer of the projects above.
     </td>
   </tr>
 </table>
