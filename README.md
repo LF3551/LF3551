@@ -7,7 +7,6 @@
 [![Medium](https://img.shields.io/badge/Medium-@aleksei.aleinikov.gr-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aleksei.aleinikov.gr)
 [![Bluesky](https://img.shields.io/badge/Bluesky-alekseialeinikov.com-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/alekseialeinikov.com)
 [![Cloud Skills Boost](https://img.shields.io/badge/Cloud_Skills_Boost-Diamond_League_180k+-FBBC04?style=for-the-badge&logo=googlecloud&logoColor=black)](https://www.cloudskillsboost.google/public_profiles/3f0276b2-6903-48d5-adf1-8831d5555c7e)
-[![Follow on GitHub](https://img.shields.io/github/followers/LF3551?label=Follow&style=for-the-badge&logo=github&color=24292f)](https://github.com/LF3551)
 
 </div>
 
@@ -47,9 +46,8 @@ Currently designing and operating production GCP platforms in an enterprise envi
 | [**awesome-gcp**](https://github.com/LF3551/awesome-gcp) | Curated Google Cloud tools and resources: GKE, Cloud Run, BigQuery, Vertex AI, Terraform, security and FinOps. Links checked weekly. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-gcp?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-gcp) |
 | [**awesome-wireguard**](https://github.com/LF3551/awesome-wireguard) | Curated, link-checked WireGuard and Tailscale tools: mesh VPNs, self-hosted servers, web UIs, clients and guides. | [![Stars](https://img.shields.io/github/stars/LF3551/awesome-wireguard?style=flat-square&label=%E2%98%85&color=4285F4)](https://github.com/LF3551/awesome-wireguard) |
 | [**Worta**](https://chromewebstore.google.com/detail/worta/glmkbclallhhgjcdojhdhjgkadghbimc) | Chrome extension that teaches you the words you read: translation in context and reviews right on the page. Free, private, 39 languages. | [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/worta/glmkbclallhhgjcdojhdhjgkadghbimc) |
-| **Benchmarks** | Reproducible benchmarks behind my articles: [typescript-7-vs-6-benchmark](https://github.com/LF3551/typescript-7-vs-6-benchmark), [postgres-index-benchmark](https://github.com/LF3551/postgres-index-benchmark), [python-type-checkers-benchmark](https://github.com/LF3551/python-type-checkers-benchmark), [agent-memory-benchmark](https://github.com/LF3551/agent-memory-benchmark), [ai-gateway-benchmark](https://github.com/LF3551/ai-gateway-benchmark), [data-cleaning-benchmark](https://github.com/LF3551/data-cleaning-benchmark), [reverse-proxy-benchmark](https://github.com/LF3551/reverse-proxy-benchmark). | |
 
-New tools and lists show up here first: **[follow @LF3551](https://github.com/LF3551)** to see them, and star the ones that help you.
+New tools and lists show up here first. Star the ones that help you.
 
 ---
 
