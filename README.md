@@ -104,16 +104,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Muse Glimmer 1.5 30B on a 24 GB GPU: 81% on MMLU-Pro, 1.77× Faster With DFlash-2, and When to Turn It Off**](https://www.alekseialeinikov.com/en/blog/topics/ai/muse-glimmer-1-5-30b-24gb-gpu-benchmark-vram-speed-quality) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
+- [**pnpm vs npm vs Bun &lpar;and Yarn&rpar;: JavaScript Package Manager Benchmark, Monorepos, and Security**](https://www.alekseialeinikov.com/en/blog/topics/programming/pnpm-vs-npm-vs-bun-package-manager-benchmark) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
+- [**python-dotenv vs pydantic-settings: How to Handle API Keys and Environment Variables in Python**](https://www.alekseialeinikov.com/en/blog/topics/programming/python-dotenv-vs-pydantic-settings-api-keys) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
 - [**Kubernetes cert-manager for Post-Quantum TLS and 47-Day Certificates: ML-DSA, ACME Profiles, and ARI**](https://www.alekseialeinikov.com/en/blog/topics/security/cert-manager-post-quantum-tls-47-day-acme-kubernetes) &nbsp;·&nbsp; <sub>Dec 20, 2026</sub>
 - [**Home Assistant on a Mac with UTM: Apple Silicon Setup with a Network Zigbee Coordinator**](https://www.alekseialeinikov.com/en/blog/topics/lab/home-assistant-on-mac-utm-apple-silicon-network-zigbee-coordinator) &nbsp;·&nbsp; <sub>Dec 20, 2026</sub>
 - [**SONOFF Dongle Max CC2674P10 Review: Dongle-MP10 as a Network Zigbee Coordinator in Home Assistant**](https://www.alekseialeinikov.com/en/blog/topics/lab/sonoff-dongle-max-cc2674p10-review-home-assistant-zha) &nbsp;·&nbsp; <sub>Dec 19, 2026</sub>
 - [**Zigbee vs Matter Smart Plug: SONOFF S60ZBTPF vs S61STPF Measured in Home Assistant**](https://www.alekseialeinikov.com/en/blog/topics/lab/zigbee-vs-matter-smart-plug-sonoff-s60zbtpf-vs-s61stpf) &nbsp;·&nbsp; <sub>Dec 19, 2026</sub>
 - [**Anthropic Rattle Explained: What Is Proved, What Is Trusted, and the 591 Checker Errors in Its Own Ledger**](https://www.alekseialeinikov.com/en/blog/topics/ai/anthropic-rattle-explained-verified-language-vs-rust) &nbsp;·&nbsp; <sub>Dec 19, 2026</sub>
 - [**Gemini Helium Explained: Opus 5.5 Score at 31% of the Cost, Thinking Levels and the API Traps**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-helium-explained-benchmarks-pricing-vs-claude-opus-5-5) &nbsp;·&nbsp; <sub>Dec 18, 2026</sub>
-- [**A2UI Explained: My Agent Answers With Cards Now, and One Renderer Printed ##**](https://www.alekseialeinikov.com/en/blog/topics/ai/a2ui-explained-live-a2a-agent-two-renderers) &nbsp;·&nbsp; <sub>Dec 18, 2026</sub>
-- [**Mistral 5 Nano on a 40 GB GPU: The Small Build Scored 21%, the Full Weights 82%**](https://www.alekseialeinikov.com/en/blog/topics/ai/mistral-5-nano-40gb-gpu-benchmark-vram-speed-quality) &nbsp;·&nbsp; <sub>Dec 18, 2026</sub>
-- [**Merkle Tree Certificates Explained: How Post-Quantum HTTPS Drops the Certificate Chain**](https://www.alekseialeinikov.com/en/blog/topics/security/merkle-tree-certificates-explained-post-quantum-tls) &nbsp;·&nbsp; <sub>Dec 18, 2026</sub>
-- [**Gitleaks Is Frozen: Betterleaks vs TruffleHog, Tested**](https://www.alekseialeinikov.com/en/blog/topics/security/gitleaks-vs-betterleaks-vs-trufflehog) &nbsp;·&nbsp; <sub>Dec 17, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**A2UI Explained: My Agent Answers With Cards Now, and One Renderer Printed ##**](https://www.alekseialeinikov.com/en/blog/topics/ai/a2ui-explained-live-a2a-agent-two-renderers) &nbsp;·&nbsp; <sub>Dec 18, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
