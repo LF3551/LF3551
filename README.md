@@ -104,16 +104,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Gemini for Mac in Europe: What Google Blocks, and the Door It Left Open**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-mac-app-europe-tasks-local-folders-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
+- [**GPT-Live vs Gemini Live: What a 10-Minute AI Phone Call Really Costs**](https://www.alekseialeinikov.com/en/blog/topics/ai/gpt-live-vs-gemini-live-cost-per-minute-latency-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
+- [**ChatGPT Skydive Review: I Gave It My Mac, Five Tasks and a Trap**](https://www.alekseialeinikov.com/en/blog/topics/ai/chatgpt-skydive-review-mac-test-pricing-security) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
+- [**Claude Opus 5.6 vs Sonnet 5.6: Number One at a Fifth of Fable&#39;s Cost, and the Prompts It Hands to Older Models**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
+- [**OpenAI GPT-Ada Explained: The Model OpenAI Won&#39;t Sell You — 5× CPUs, 95% Chrome Exploits, and the Real Ways In**](https://www.alekseialeinikov.com/en/blog/topics/ai/openai-gpt-ada-benchmarks-vs-astra-system-card-access) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
+- [**NVIDIA Vera Rubin Isn&#39;t About Faster GPUs. It&#39;s NVIDIA Coming for Intel and AMD**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-vera-rubin-why-nvidia-built-vera-cpu) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
 - [**Muse Glimmer 1.5 30B on a 24 GB GPU: 81% on MMLU-Pro, 1.77× Faster With DFlash-2, and When to Turn It Off**](https://www.alekseialeinikov.com/en/blog/topics/ai/muse-glimmer-1-5-30b-24gb-gpu-benchmark-vram-speed-quality) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
 - [**pnpm vs npm vs Bun &lpar;and Yarn&rpar;: JavaScript Package Manager Benchmark, Monorepos, and Security**](https://www.alekseialeinikov.com/en/blog/topics/programming/pnpm-vs-npm-vs-bun-package-manager-benchmark) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
 - [**python-dotenv vs pydantic-settings: How to Handle API Keys and Environment Variables in Python**](https://www.alekseialeinikov.com/en/blog/topics/programming/python-dotenv-vs-pydantic-settings-api-keys) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
-- [**Kubernetes cert-manager for Post-Quantum TLS and 47-Day Certificates: ML-DSA, ACME Profiles, and ARI**](https://www.alekseialeinikov.com/en/blog/topics/security/cert-manager-post-quantum-tls-47-day-acme-kubernetes) &nbsp;·&nbsp; <sub>Dec 20, 2026</sub>
-- [**Home Assistant on a Mac with UTM: Apple Silicon Setup with a Network Zigbee Coordinator**](https://www.alekseialeinikov.com/en/blog/topics/lab/home-assistant-on-mac-utm-apple-silicon-network-zigbee-coordinator) &nbsp;·&nbsp; <sub>Dec 20, 2026</sub>
-- [**SONOFF Dongle Max CC2674P10 Review: Dongle-MP10 as a Network Zigbee Coordinator in Home Assistant**](https://www.alekseialeinikov.com/en/blog/topics/lab/sonoff-dongle-max-cc2674p10-review-home-assistant-zha) &nbsp;·&nbsp; <sub>Dec 19, 2026</sub>
-- [**Zigbee vs Matter Smart Plug: SONOFF S60ZBTPF vs S61STPF Measured in Home Assistant**](https://www.alekseialeinikov.com/en/blog/topics/lab/zigbee-vs-matter-smart-plug-sonoff-s60zbtpf-vs-s61stpf) &nbsp;·&nbsp; <sub>Dec 19, 2026</sub>
-- [**Anthropic Rattle Explained: What Is Proved, What Is Trusted, and the 591 Checker Errors in Its Own Ledger**](https://www.alekseialeinikov.com/en/blog/topics/ai/anthropic-rattle-explained-verified-language-vs-rust) &nbsp;·&nbsp; <sub>Dec 19, 2026</sub>
-- [**Gemini Helium Explained: Opus 5.5 Score at 31% of the Cost, Thinking Levels and the API Traps**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-helium-explained-benchmarks-pricing-vs-claude-opus-5-5) &nbsp;·&nbsp; <sub>Dec 18, 2026</sub>
-- [**A2UI Explained: My Agent Answers With Cards Now, and One Renderer Printed ##**](https://www.alekseialeinikov.com/en/blog/topics/ai/a2ui-explained-live-a2a-agent-two-renderers) &nbsp;·&nbsp; <sub>Dec 18, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Kubernetes cert-manager for Post-Quantum TLS and 47-Day Certificates: ML-DSA, ACME Profiles, and ARI**](https://www.alekseialeinikov.com/en/blog/topics/security/cert-manager-post-quantum-tls-47-day-acme-kubernetes) &nbsp;·&nbsp; <sub>Dec 20, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
