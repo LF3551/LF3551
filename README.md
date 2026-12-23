@@ -24,6 +24,7 @@ Currently designing and operating production GCP platforms in an enterprise envi
 ![GCP](https://img.shields.io/badge/GCP_Professional-6×_Certified-34A853?style=flat-square&logo=googlecloud&logoColor=white)
 ![Product Expert](https://img.shields.io/badge/Google-Product_Expert-EA4335?style=flat-square&logo=google&logoColor=white)
 ![Security Champion](https://img.shields.io/badge/Google_Cloud_Security-Champion-1A73E8?style=flat-square&logo=googlecloud&logoColor=white)
+[![ISO/IEC 27001 Lead Implementer](https://img.shields.io/badge/PECB-ISO%2FIEC_27001_Lead_Implementer-B5121B?style=flat-square)](https://www.credly.com/badges/2ec35d8f-dc9a-4685-95c3-7ba550958e15/public_url)
 ![CCSK](https://img.shields.io/badge/CSA-CCSK_v5-7D3C98?style=flat-square&logoColor=white)
 ![CCZT](https://img.shields.io/badge/CSA-CCZT-7D3C98?style=flat-square&logoColor=white)
 ![TAISE](https://img.shields.io/badge/CSA-TAISE-7D3C98?style=flat-square&logoColor=white)
@@ -63,7 +64,7 @@ New tools and lists show up here first. Star the ones that help you.
     <td width="50%" valign="top">
       <h3>Cloud Security</h3>
       <b>Google Cloud Security Champion</b> and one of <b>41 Google Cloud Ambassadors for Infrastructure</b> worldwide, recognised among Google Cloud's Top Global Ambassadors (December 2026).<br><br>
-      Zero Trust and least-privilege IAM (Workload Identity Federation, Org Policies), VPC Service Controls, Cloud Armor WAF and DDoS protection, Cloud KMS / CMEK, supply-chain integrity (Binary Authorization, Sigstore, SLSA) and policy as code, built into the platform from day one rather than added afterwards. Threat modeling, architecture reviews and audit-ready controls aligned with <b>ISO/IEC 27001</b>, <b>NIS-2</b> and the <b>EU AI Act</b>. CSA certified: CCSK, CCZT, TAISE.
+      Zero Trust and least-privilege IAM (Workload Identity Federation, Org Policies), VPC Service Controls, Cloud Armor WAF and DDoS protection, Cloud KMS / CMEK, supply-chain integrity (Binary Authorization, Sigstore, SLSA) and policy as code, built into the platform from day one rather than added afterwards. Threat modeling, architecture reviews and audit-ready controls aligned with <b>ISO/IEC 27001</b>, <b>NIS-2</b> and the <b>EU AI Act</b>. PECB-certified <b>ISO/IEC 27001 Lead Implementer</b>; CSA certified: CCSK, CCZT, TAISE.
     </td>
   </tr>
   <tr>
@@ -93,7 +94,7 @@ New tools and lists show up here first. Star the ones that help you.
 | **Google Cloud** | GKE, IAM, VPC, Cloud Armor, Binary Authorization, Cloud Run, Security Command Center, Vertex AI |
 | **Platform & IaC** | Kubernetes, Terraform, Argo CD (GitOps), Helm, GitHub Actions, GitLab CI |
 | **Security** | Zero Trust, IAM, Workload Identity Federation, VPC Service Controls, Cloud Armor, Cloud KMS, OPA, Kyverno, Sigstore, SLSA, gosec |
-| **Compliance** | ISO/IEC 27001, NIS-2, EU AI Act, threat modeling, security architecture reviews |
+| **Compliance** | ISO/IEC 27001 (Lead Implementer), ISMS, NIS-2, EU AI Act, threat modeling, security architecture reviews |
 | **Observability** | Prometheus, Grafana, OpenTelemetry, Cloud Monitoring |
 | **Languages** | Python, Go, TypeScript, JavaScript, Bash |
 | **Other clouds** | AWS, Azure, OpenStack |
