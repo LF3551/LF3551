@@ -104,16 +104,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**MinIO Alternatives: I Swapped One Line in docker-compose Five Times**](https://www.alekseialeinikov.com/en/blog/topics/devops/minio-alternatives-rustfs-garage-seaweedfs) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
+- [**Helm vs Kustomize in Argo CD: One Commit, Three Migrations**](https://www.alekseialeinikov.com/en/blog/topics/devops/kustomize-vs-helm-argo-cd) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
+- [**Go vs Rust for Backend APIs: I Built the Same Service Twice**](https://www.alekseialeinikov.com/en/blog/topics/programming/go-vs-rust-backend-api-benchmark) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
+- [**Nothing Got Out of the Docker Sandbox. Until I Typed git status**](https://www.alekseialeinikov.com/en/blog/topics/security/docker-sandbox-security-test-git-hooks-ai-agents) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
 - [**Gemini for Mac in Europe: What Google Blocks, and the Door It Left Open**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-mac-app-europe-tasks-local-folders-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
 - [**GPT-Live vs Gemini Live: What a 10-Minute AI Phone Call Really Costs**](https://www.alekseialeinikov.com/en/blog/topics/ai/gpt-live-vs-gemini-live-cost-per-minute-latency-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
 - [**ChatGPT Skydive Review: I Gave It My Mac, Five Tasks and a Trap**](https://www.alekseialeinikov.com/en/blog/topics/ai/chatgpt-skydive-review-mac-test-pricing-security) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
 - [**Claude Opus 5.6 vs Sonnet 5.6: Number One at a Fifth of Fable&#39;s Cost, and the Prompts It Hands to Older Models**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
 - [**OpenAI GPT-Ada Explained: The Model OpenAI Won&#39;t Sell You — 5× CPUs, 95% Chrome Exploits, and the Real Ways In**](https://www.alekseialeinikov.com/en/blog/topics/ai/openai-gpt-ada-benchmarks-vs-astra-system-card-access) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
-- [**NVIDIA Vera Rubin Isn&#39;t About Faster GPUs. It&#39;s NVIDIA Coming for Intel and AMD**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-vera-rubin-why-nvidia-built-vera-cpu) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
-- [**Muse Glimmer 1.5 30B on a 24 GB GPU: 81% on MMLU-Pro, 1.77× Faster With DFlash-2, and When to Turn It Off**](https://www.alekseialeinikov.com/en/blog/topics/ai/muse-glimmer-1-5-30b-24gb-gpu-benchmark-vram-speed-quality) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
-- [**pnpm vs npm vs Bun &lpar;and Yarn&rpar;: JavaScript Package Manager Benchmark, Monorepos, and Security**](https://www.alekseialeinikov.com/en/blog/topics/programming/pnpm-vs-npm-vs-bun-package-manager-benchmark) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
-- [**python-dotenv vs pydantic-settings: How to Handle API Keys and Environment Variables in Python**](https://www.alekseialeinikov.com/en/blog/topics/programming/python-dotenv-vs-pydantic-settings-api-keys) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
-- [**Kubernetes cert-manager for Post-Quantum TLS and 47-Day Certificates: ML-DSA, ACME Profiles, and ARI**](https://www.alekseialeinikov.com/en/blog/topics/security/cert-manager-post-quantum-tls-47-day-acme-kubernetes) &nbsp;·&nbsp; <sub>Dec 20, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**NVIDIA Vera Rubin Isn&#39;t About Faster GPUs. It&#39;s NVIDIA Coming for Intel and AMD**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-vera-rubin-why-nvidia-built-vera-cpu) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
