@@ -105,16 +105,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Spec Kit vs OpenSpec vs BMAD: I Ran the Same Ticket 32 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/spec-kit-vs-openspec-vs-bmad) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
+- [**I Asked Eight AI Models for Unit Tests, Then Broke the Code 293 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/mutation-testing-ai-written-tests) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
+- [**Best Local LLM by Memory: What Fits in 8, 12, 16, 24, 32, 48 and 64 GB**](https://www.alekseialeinikov.com/en/blog/topics/ai/best-local-llm-by-ram-vram) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
+- [**Zero Data Retention for LLM APIs: What It Covers, What Stays Stored, and How to Check**](https://www.alekseialeinikov.com/en/blog/topics/security/zero-data-retention-llm-api-what-it-covers) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
+- [**Your Cloud Has ISO 27001 and a C5 Attestation. Your Audit Can Still Fail**](https://www.alekseialeinikov.com/en/blog/topics/security/cloud-provider-certificates-iso-27001-bsi-c5-soc-2) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
 - [**MinIO Alternatives: I Swapped One Line in docker-compose Five Times**](https://www.alekseialeinikov.com/en/blog/topics/devops/minio-alternatives-rustfs-garage-seaweedfs) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
 - [**Helm vs Kustomize in Argo CD: One Commit, Three Migrations**](https://www.alekseialeinikov.com/en/blog/topics/devops/kustomize-vs-helm-argo-cd) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
 - [**Go vs Rust for Backend APIs: I Built the Same Service Twice**](https://www.alekseialeinikov.com/en/blog/topics/programming/go-vs-rust-backend-api-benchmark) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
 - [**Nothing Got Out of the Docker Sandbox. Until I Typed git status**](https://www.alekseialeinikov.com/en/blog/topics/security/docker-sandbox-security-test-git-hooks-ai-agents) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
-- [**Gemini for Mac in Europe: What Google Blocks, and the Door It Left Open**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-mac-app-europe-tasks-local-folders-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
-- [**GPT-Live vs Gemini Live: What a 10-Minute AI Phone Call Really Costs**](https://www.alekseialeinikov.com/en/blog/topics/ai/gpt-live-vs-gemini-live-cost-per-minute-latency-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
-- [**ChatGPT Skydive Review: I Gave It My Mac, Five Tasks and a Trap**](https://www.alekseialeinikov.com/en/blog/topics/ai/chatgpt-skydive-review-mac-test-pricing-security) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
-- [**Claude Opus 5.6 vs Sonnet 5.6: Number One at a Fifth of Fable&#39;s Cost, and the Prompts It Hands to Older Models**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
-- [**OpenAI GPT-Ada Explained: The Model OpenAI Won&#39;t Sell You — 5× CPUs, 95% Chrome Exploits, and the Real Ways In**](https://www.alekseialeinikov.com/en/blog/topics/ai/openai-gpt-ada-benchmarks-vs-astra-system-card-access) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub>
-- [**NVIDIA Vera Rubin Isn&#39;t About Faster GPUs. It&#39;s NVIDIA Coming for Intel and AMD**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-vera-rubin-why-nvidia-built-vera-cpu) &nbsp;·&nbsp; <sub>Dec 21, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Gemini for Mac in Europe: What Google Blocks, and the Door It Left Open**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-mac-app-europe-tasks-local-folders-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
