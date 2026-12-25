@@ -105,16 +105,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**scp Took 36 Minutes. rsync -az Took 5 Seconds.**](https://www.alekseialeinikov.com/en/blog/topics/devops/rsync-flags-measured-vs-scp-rclone-tar) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
+- [**Blender MCP, Tested: Eight Models Built the Same Room for $0.007 to $1.23**](https://www.alekseialeinikov.com/en/blog/topics/ai/blender-mcp-tested-eight-models-cost-security) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
+- [**Muse Ember Explained: Benchmarks, Price, vs GPT-6 Luna and Claude Haiku**](https://www.alekseialeinikov.com/en/blog/topics/ai/muse-ember-explained-benchmarks-pricing-vs-gpt-6-luna) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
+- [**At 2% Packet Loss HTTP/3 Took 47 Seconds and HTTP/2 Took 49. One Setting Made Both Under 3.**](https://www.alekseialeinikov.com/en/blog/topics/devops/http3-vs-http2-packet-loss-quic-benchmark) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
+- [**Five Git Worktrees Cost 33 MB. Their node_modules Cost 1.1 GB.**](https://www.alekseialeinikov.com/en/blog/topics/programming/git-worktree-what-it-copies-shares-breaks) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
+- [**Conway&#39;s Law, Measured: 19,000 Commits Against Three CODEOWNERS Files**](https://www.alekseialeinikov.com/en/blog/topics/architecture/conways-law-explained-measured) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
 - [**Spec Kit vs OpenSpec vs BMAD: I Ran the Same Ticket 32 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/spec-kit-vs-openspec-vs-bmad) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
 - [**I Asked Eight AI Models for Unit Tests, Then Broke the Code 293 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/mutation-testing-ai-written-tests) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
 - [**Best Local LLM by Memory: What Fits in 8, 12, 16, 24, 32, 48 and 64 GB**](https://www.alekseialeinikov.com/en/blog/topics/ai/best-local-llm-by-ram-vram) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
-- [**Zero Data Retention for LLM APIs: What It Covers, What Stays Stored, and How to Check**](https://www.alekseialeinikov.com/en/blog/topics/security/zero-data-retention-llm-api-what-it-covers) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
-- [**Your Cloud Has ISO 27001 and a C5 Attestation. Your Audit Can Still Fail**](https://www.alekseialeinikov.com/en/blog/topics/security/cloud-provider-certificates-iso-27001-bsi-c5-soc-2) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
-- [**MinIO Alternatives: I Swapped One Line in docker-compose Five Times**](https://www.alekseialeinikov.com/en/blog/topics/devops/minio-alternatives-rustfs-garage-seaweedfs) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
-- [**Helm vs Kustomize in Argo CD: One Commit, Three Migrations**](https://www.alekseialeinikov.com/en/blog/topics/devops/kustomize-vs-helm-argo-cd) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
-- [**Go vs Rust for Backend APIs: I Built the Same Service Twice**](https://www.alekseialeinikov.com/en/blog/topics/programming/go-vs-rust-backend-api-benchmark) &nbsp;·&nbsp; <sub>Dec 23, 2026</sub>
-- [**Nothing Got Out of the Docker Sandbox. Until I Typed git status**](https://www.alekseialeinikov.com/en/blog/topics/security/docker-sandbox-security-test-git-hooks-ai-agents) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub>
-- [**Gemini for Mac in Europe: What Google Blocks, and the Door It Left Open**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-mac-app-europe-tasks-local-folders-test) &nbsp;·&nbsp; <sub>Dec 22, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Zero Data Retention for LLM APIs: What It Covers, What Stays Stored, and How to Check**](https://www.alekseialeinikov.com/en/blog/topics/security/zero-data-retention-llm-api-what-it-covers) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
