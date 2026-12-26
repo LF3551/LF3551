@@ -105,6 +105,7 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**The Dead Letter Queue That Stayed Empty: One Poison Message in RabbitMQ, Kafka and NATS**](https://www.alekseialeinikov.com/en/blog/topics/architecture/dead-letter-queue-rabbitmq-kafka-nats-tested) &nbsp;·&nbsp; <sub>Dec 26, 2026</sub>
 - [**scp Took 36 Minutes. rsync -az Took 5 Seconds.**](https://www.alekseialeinikov.com/en/blog/topics/devops/rsync-flags-measured-vs-scp-rclone-tar) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
 - [**Blender MCP, Tested: Eight Models Built the Same Room for $0.007 to $1.23**](https://www.alekseialeinikov.com/en/blog/topics/ai/blender-mcp-tested-eight-models-cost-security) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
 - [**Muse Ember Explained: Benchmarks, Price, vs GPT-6 Luna and Claude Haiku**](https://www.alekseialeinikov.com/en/blog/topics/ai/muse-ember-explained-benchmarks-pricing-vs-gpt-6-luna) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
@@ -113,8 +114,7 @@ New tools and lists show up here first. Star the ones that help you.
 - [**Conway&#39;s Law, Measured: 19,000 Commits Against Three CODEOWNERS Files**](https://www.alekseialeinikov.com/en/blog/topics/architecture/conways-law-explained-measured) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
 - [**Spec Kit vs OpenSpec vs BMAD: I Ran the Same Ticket 32 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/spec-kit-vs-openspec-vs-bmad) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
 - [**I Asked Eight AI Models for Unit Tests, Then Broke the Code 293 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/mutation-testing-ai-written-tests) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
-- [**Best Local LLM by Memory: What Fits in 8, 12, 16, 24, 32, 48 and 64 GB**](https://www.alekseialeinikov.com/en/blog/topics/ai/best-local-llm-by-ram-vram) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
-- [**Zero Data Retention for LLM APIs: What It Covers, What Stays Stored, and How to Check**](https://www.alekseialeinikov.com/en/blog/topics/security/zero-data-retention-llm-api-what-it-covers) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Best Local LLM by Memory: What Fits in 8, 12, 16, 24, 32, 48 and 64 GB**](https://www.alekseialeinikov.com/en/blog/topics/ai/best-local-llm-by-ram-vram) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
