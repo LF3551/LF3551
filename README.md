@@ -105,16 +105,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**ECS vs EKS vs Fargate vs EC2: All Six AWS Container Modes Compared**](https://www.alekseialeinikov.com/en/blog/topics/cloud/ecs-vs-eks-vs-fargate-vs-ec2-cost-benchmark) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
+- [**LM Studio vs Ollama vs llama.cpp: Same GGUF Model, Different Defaults**](https://www.alekseialeinikov.com/en/blog/topics/ai/lm-studio-vs-ollama-vs-llama-cpp-speed-memory-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
+- [**Git LFS vs Partial, Shallow and Sparse Clones: Seven Clone Modes Measured**](https://www.alekseialeinikov.com/en/blog/topics/programming/git-lfs-vs-partial-shallow-sparse-clone-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
+- [**Supabase vs Firebase: What a Polling Bug Costs and Where Each One Leaks**](https://www.alekseialeinikov.com/en/blog/topics/data/supabase-vs-firebase-pricing-rls-sql-connect-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
 - [**I Read 4,857 Architecture Decision Records. Five in Six Were Written in the Last Year.**](https://www.alekseialeinikov.com/en/blog/topics/architecture/architecture-decision-records-examples-measured) &nbsp;·&nbsp; <sub>Dec 27, 2026</sub>
 - [**The Dead Letter Queue That Stayed Empty: One Poison Message in RabbitMQ, Kafka and NATS**](https://www.alekseialeinikov.com/en/blog/topics/architecture/dead-letter-queue-rabbitmq-kafka-nats-tested) &nbsp;·&nbsp; <sub>Dec 26, 2026</sub>
 - [**scp Took 36 Minutes. rsync -az Took 5 Seconds.**](https://www.alekseialeinikov.com/en/blog/topics/devops/rsync-flags-measured-vs-scp-rclone-tar) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
 - [**Blender MCP, Tested: Eight Models Built the Same Room for $0.007 to $1.23**](https://www.alekseialeinikov.com/en/blog/topics/ai/blender-mcp-tested-eight-models-cost-security) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
 - [**Muse Ember Explained: Benchmarks, Price, vs GPT-6 Luna and Claude Haiku**](https://www.alekseialeinikov.com/en/blog/topics/ai/muse-ember-explained-benchmarks-pricing-vs-gpt-6-luna) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
-- [**At 2% Packet Loss HTTP/3 Took 47 Seconds and HTTP/2 Took 49. One Setting Made Both Under 3.**](https://www.alekseialeinikov.com/en/blog/topics/devops/http3-vs-http2-packet-loss-quic-benchmark) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
-- [**Five Git Worktrees Cost 33 MB. Their node_modules Cost 1.1 GB.**](https://www.alekseialeinikov.com/en/blog/topics/programming/git-worktree-what-it-copies-shares-breaks) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
-- [**Conway&#39;s Law, Measured: 19,000 Commits Against Three CODEOWNERS Files**](https://www.alekseialeinikov.com/en/blog/topics/architecture/conways-law-explained-measured) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
-- [**Spec Kit vs OpenSpec vs BMAD: I Ran the Same Ticket 32 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/spec-kit-vs-openspec-vs-bmad) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub>
-- [**I Asked Eight AI Models for Unit Tests, Then Broke the Code 293 Times**](https://www.alekseialeinikov.com/en/blog/topics/programming/mutation-testing-ai-written-tests) &nbsp;·&nbsp; <sub>Dec 24, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**At 2% Packet Loss HTTP/3 Took 47 Seconds and HTTP/2 Took 49. One Setting Made Both Under 3.**](https://www.alekseialeinikov.com/en/blog/topics/devops/http3-vs-http2-packet-loss-quic-benchmark) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
