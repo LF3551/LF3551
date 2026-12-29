@@ -105,16 +105,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Fermion Neutrino-2 Explained: Inkling 2 Mini in 4.8 GB, Tested Against a GGUF Build**](https://www.alekseialeinikov.com/en/blog/topics/ai/fermion-neutrino-2-explained-inkling-2-mini-4-8-gb-vs-gguf-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
+- [**NVIDIA Dory 2.0 4B, Loop by Loop: 48 Tokens per Second Becomes 18**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-dory-2-0-4b-llama-cpp-loop-speed-memory-t4) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
+- [**CloudTrail vs CloudWatch: The Same 100,000 Events Cost $0, $0.07 or $2.00**](https://www.alekseialeinikov.com/en/blog/topics/security/cloudtrail-vs-cloudwatch-difference-cost-speed) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
+- [**Telegram&#39;s TinyASR vs whisper.cpp: A 32 MB Speech Model Against Whisper on a Mac**](https://www.alekseialeinikov.com/en/blog/topics/ai/tinyasr-vs-whisper-cpp-speed-accuracy-memory-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
 - [**ECS vs EKS vs Fargate vs EC2: All Six AWS Container Modes Compared**](https://www.alekseialeinikov.com/en/blog/topics/cloud/ecs-vs-eks-vs-fargate-vs-ec2-cost-benchmark) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
 - [**LM Studio vs Ollama vs llama.cpp: Same GGUF Model, Different Defaults**](https://www.alekseialeinikov.com/en/blog/topics/ai/lm-studio-vs-ollama-vs-llama-cpp-speed-memory-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
 - [**Git LFS vs Partial, Shallow and Sparse Clones: Seven Clone Modes Measured**](https://www.alekseialeinikov.com/en/blog/topics/programming/git-lfs-vs-partial-shallow-sparse-clone-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
 - [**Supabase vs Firebase: What a Polling Bug Costs and Where Each One Leaks**](https://www.alekseialeinikov.com/en/blog/topics/data/supabase-vs-firebase-pricing-rls-sql-connect-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
 - [**I Read 4,857 Architecture Decision Records. Five in Six Were Written in the Last Year.**](https://www.alekseialeinikov.com/en/blog/topics/architecture/architecture-decision-records-examples-measured) &nbsp;·&nbsp; <sub>Dec 27, 2026</sub>
-- [**The Dead Letter Queue That Stayed Empty: One Poison Message in RabbitMQ, Kafka and NATS**](https://www.alekseialeinikov.com/en/blog/topics/architecture/dead-letter-queue-rabbitmq-kafka-nats-tested) &nbsp;·&nbsp; <sub>Dec 26, 2026</sub>
-- [**scp Took 36 Minutes. rsync -az Took 5 Seconds.**](https://www.alekseialeinikov.com/en/blog/topics/devops/rsync-flags-measured-vs-scp-rclone-tar) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
-- [**Blender MCP, Tested: Eight Models Built the Same Room for $0.007 to $1.23**](https://www.alekseialeinikov.com/en/blog/topics/ai/blender-mcp-tested-eight-models-cost-security) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
-- [**Muse Ember Explained: Benchmarks, Price, vs GPT-6 Luna and Claude Haiku**](https://www.alekseialeinikov.com/en/blog/topics/ai/muse-ember-explained-benchmarks-pricing-vs-gpt-6-luna) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub>
-- [**At 2% Packet Loss HTTP/3 Took 47 Seconds and HTTP/2 Took 49. One Setting Made Both Under 3.**](https://www.alekseialeinikov.com/en/blog/topics/devops/http3-vs-http2-packet-loss-quic-benchmark) &nbsp;·&nbsp; <sub>Dec 25, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**The Dead Letter Queue That Stayed Empty: One Poison Message in RabbitMQ, Kafka and NATS**](https://www.alekseialeinikov.com/en/blog/topics/architecture/dead-letter-queue-rabbitmq-kafka-nats-tested) &nbsp;·&nbsp; <sub>Dec 26, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
