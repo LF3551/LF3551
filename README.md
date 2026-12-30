@@ -105,16 +105,16 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**CrowdSec vs Fail2ban on One Real Attack Log: 344,631 Password Guesses, and the Setting That Decides the Result**](https://www.alekseialeinikov.com/en/blog/topics/security/crowdsec-vs-fail2ban-same-attack-log-measured) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
+- [**Secrets Manager vs Parameter Store vs KMS: 300 Workers Asked for Config, None Got It**](https://www.alekseialeinikov.com/en/blog/topics/security/secrets-manager-vs-parameter-store-vs-kms-limits-cost) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
+- [**Medallion Architecture, Measured: What Bronze, Silver and Gold Cost on 47 Million Rows**](https://www.alekseialeinikov.com/en/blog/topics/architecture/medallion-architecture-bronze-silver-gold-measured) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
+- [**Trivy vs Grype on Twelve Images: 2,151 Findings or 713 in node:22, and Five Reasons Why**](https://www.alekseialeinikov.com/en/blog/topics/security/trivy-vs-grype-twelve-images-compared) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
 - [**Fermion Neutrino-2 Explained: Inkling 2 Mini in 4.8 GB, Tested Against a GGUF Build**](https://www.alekseialeinikov.com/en/blog/topics/ai/fermion-neutrino-2-explained-inkling-2-mini-4-8-gb-vs-gguf-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
 - [**NVIDIA Dory 2.0 4B, Loop by Loop: 48 Tokens per Second Becomes 18**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-dory-2-0-4b-llama-cpp-loop-speed-memory-t4) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
 - [**CloudTrail vs CloudWatch: The Same 100,000 Events Cost $0, $0.07 or $2.00**](https://www.alekseialeinikov.com/en/blog/topics/security/cloudtrail-vs-cloudwatch-difference-cost-speed) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
 - [**Telegram&#39;s TinyASR vs whisper.cpp: A 32 MB Speech Model Against Whisper on a Mac**](https://www.alekseialeinikov.com/en/blog/topics/ai/tinyasr-vs-whisper-cpp-speed-accuracy-memory-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
 - [**ECS vs EKS vs Fargate vs EC2: All Six AWS Container Modes Compared**](https://www.alekseialeinikov.com/en/blog/topics/cloud/ecs-vs-eks-vs-fargate-vs-ec2-cost-benchmark) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
-- [**LM Studio vs Ollama vs llama.cpp: Same GGUF Model, Different Defaults**](https://www.alekseialeinikov.com/en/blog/topics/ai/lm-studio-vs-ollama-vs-llama-cpp-speed-memory-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
-- [**Git LFS vs Partial, Shallow and Sparse Clones: Seven Clone Modes Measured**](https://www.alekseialeinikov.com/en/blog/topics/programming/git-lfs-vs-partial-shallow-sparse-clone-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
-- [**Supabase vs Firebase: What a Polling Bug Costs and Where Each One Leaks**](https://www.alekseialeinikov.com/en/blog/topics/data/supabase-vs-firebase-pricing-rls-sql-connect-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
-- [**I Read 4,857 Architecture Decision Records. Five in Six Were Written in the Last Year.**](https://www.alekseialeinikov.com/en/blog/topics/architecture/architecture-decision-records-examples-measured) &nbsp;·&nbsp; <sub>Dec 27, 2026</sub>
-- [**The Dead Letter Queue That Stayed Empty: One Poison Message in RabbitMQ, Kafka and NATS**](https://www.alekseialeinikov.com/en/blog/topics/architecture/dead-letter-queue-rabbitmq-kafka-nats-tested) &nbsp;·&nbsp; <sub>Dec 26, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**LM Studio vs Ollama vs llama.cpp: Same GGUF Model, Different Defaults**](https://www.alekseialeinikov.com/en/blog/topics/ai/lm-studio-vs-ollama-vs-llama-cpp-speed-memory-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
