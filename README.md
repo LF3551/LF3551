@@ -105,6 +105,8 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**30 Claude 3D Builds Runs in FreeCAD: Exact Shapes, Unstable Verdicts**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-3d-builds-tested-step-files-stress-tests) &nbsp;·&nbsp; <sub>Dec 31, 2026</sub>
+- [**SQS vs SNS vs EventBridge: One 1 MiB Message Is Billed as 16 Requests**](https://www.alekseialeinikov.com/en/blog/topics/cloud/sqs-vs-sns-vs-eventbridge-cost-per-million-messages) &nbsp;·&nbsp; <sub>Dec 31, 2026</sub>
 - [**CrowdSec vs Fail2ban on One Real Attack Log: 344,631 Password Guesses, and the Setting That Decides the Result**](https://www.alekseialeinikov.com/en/blog/topics/security/crowdsec-vs-fail2ban-same-attack-log-measured) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
 - [**Secrets Manager vs Parameter Store vs KMS: 300 Workers Asked for Config, None Got It**](https://www.alekseialeinikov.com/en/blog/topics/security/secrets-manager-vs-parameter-store-vs-kms-limits-cost) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
 - [**Medallion Architecture, Measured: What Bronze, Silver and Gold Cost on 47 Million Rows**](https://www.alekseialeinikov.com/en/blog/topics/architecture/medallion-architecture-bronze-silver-gold-measured) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
@@ -112,9 +114,7 @@ New tools and lists show up here first. Star the ones that help you.
 - [**Fermion Neutrino-2 Explained: Inkling 2 Mini in 4.8 GB, Tested Against a GGUF Build**](https://www.alekseialeinikov.com/en/blog/topics/ai/fermion-neutrino-2-explained-inkling-2-mini-4-8-gb-vs-gguf-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
 - [**NVIDIA Dory 2.0 4B, Loop by Loop: 48 Tokens per Second Becomes 18**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-dory-2-0-4b-llama-cpp-loop-speed-memory-t4) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
 - [**CloudTrail vs CloudWatch: The Same 100,000 Events Cost $0, $0.07 or $2.00**](https://www.alekseialeinikov.com/en/blog/topics/security/cloudtrail-vs-cloudwatch-difference-cost-speed) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
-- [**Telegram&#39;s TinyASR vs whisper.cpp: A 32 MB Speech Model Against Whisper on a Mac**](https://www.alekseialeinikov.com/en/blog/topics/ai/tinyasr-vs-whisper-cpp-speed-accuracy-memory-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
-- [**ECS vs EKS vs Fargate vs EC2: All Six AWS Container Modes Compared**](https://www.alekseialeinikov.com/en/blog/topics/cloud/ecs-vs-eks-vs-fargate-vs-ec2-cost-benchmark) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub>
-- [**LM Studio vs Ollama vs llama.cpp: Same GGUF Model, Different Defaults**](https://www.alekseialeinikov.com/en/blog/topics/ai/lm-studio-vs-ollama-vs-llama-cpp-speed-memory-tested) &nbsp;·&nbsp; <sub>Dec 28, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Telegram&#39;s TinyASR vs whisper.cpp: A 32 MB Speech Model Against Whisper on a Mac**](https://www.alekseialeinikov.com/en/blog/topics/ai/tinyasr-vs-whisper-cpp-speed-accuracy-memory-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
