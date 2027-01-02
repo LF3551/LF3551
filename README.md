@@ -105,6 +105,8 @@ New tools and lists show up here first. Star the ones that help you.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [**Gemma 4 26B vs Qwen4-35B-A3B: Speed, VRAM, Code and German on One A100**](https://www.alekseialeinikov.com/en/blog/topics/ai/gemma-4-26b-vs-qwen4-35b-a3b-benchmark-speed-vram-german) &nbsp;·&nbsp; <sub>Jan 2, 2027</sub>
+- [**IAM Roles Anywhere vs OIDC: A Revoked Certificate Stopped in 1.2 Seconds, a Removed Key Worked for 12 Minutes**](https://www.alekseialeinikov.com/en/blog/topics/security/iam-roles-anywhere-vs-oidc-aws-workload-identity) &nbsp;·&nbsp; <sub>Jan 2, 2027</sub>
 - [**Qwen3-TTS Benchmarks on a T4: VRAM, Voice Cloning, and the Fix for 0.3× Real Time**](https://www.alekseialeinikov.com/en/blog/topics/ai/qwen3-tts-explained-benchmarks-vram-voice-cloning-local-setup) &nbsp;·&nbsp; <sub>Jan 1, 2027</sub>
 - [**30 Claude 3D Builds Runs in FreeCAD: Exact Shapes, Unstable Verdicts**](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-3d-builds-tested-step-files-stress-tests) &nbsp;·&nbsp; <sub>Dec 31, 2026</sub>
 - [**SQS vs SNS vs EventBridge: One 1 MiB Message Is Billed as 16 Requests**](https://www.alekseialeinikov.com/en/blog/topics/cloud/sqs-vs-sns-vs-eventbridge-cost-per-million-messages) &nbsp;·&nbsp; <sub>Dec 31, 2026</sub>
@@ -112,9 +114,7 @@ New tools and lists show up here first. Star the ones that help you.
 - [**Secrets Manager vs Parameter Store vs KMS: 300 Workers Asked for Config, None Got It**](https://www.alekseialeinikov.com/en/blog/topics/security/secrets-manager-vs-parameter-store-vs-kms-limits-cost) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
 - [**Medallion Architecture, Measured: What Bronze, Silver and Gold Cost on 47 Million Rows**](https://www.alekseialeinikov.com/en/blog/topics/architecture/medallion-architecture-bronze-silver-gold-measured) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
 - [**Trivy vs Grype on Twelve Images: 2,151 Findings or 713 in node:22, and Five Reasons Why**](https://www.alekseialeinikov.com/en/blog/topics/security/trivy-vs-grype-twelve-images-compared) &nbsp;·&nbsp; <sub>Dec 30, 2026</sub>
-- [**Fermion Neutrino-2 Explained: Inkling 2 Mini in 4.8 GB, Tested Against a GGUF Build**](https://www.alekseialeinikov.com/en/blog/topics/ai/fermion-neutrino-2-explained-inkling-2-mini-4-8-gb-vs-gguf-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
-- [**NVIDIA Dory 2.0 4B, Loop by Loop: 48 Tokens per Second Becomes 18**](https://www.alekseialeinikov.com/en/blog/topics/ai/nvidia-dory-2-0-4b-llama-cpp-loop-speed-memory-t4) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub>
-- [**CloudTrail vs CloudWatch: The Same 100,000 Events Cost $0, $0.07 or $2.00**](https://www.alekseialeinikov.com/en/blog/topics/security/cloudtrail-vs-cloudwatch-difference-cost-speed) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub><!-- BLOG-POST-LIST:END -->
+- [**Fermion Neutrino-2 Explained: Inkling 2 Mini in 4.8 GB, Tested Against a GGUF Build**](https://www.alekseialeinikov.com/en/blog/topics/ai/fermion-neutrino-2-explained-inkling-2-mini-4-8-gb-vs-gguf-test) &nbsp;·&nbsp; <sub>Dec 29, 2026</sub><!-- BLOG-POST-LIST:END -->
 
 <div align="right">
 
